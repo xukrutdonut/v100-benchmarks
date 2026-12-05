@@ -1,13 +1,38 @@
 # V100 Benchmarks
 
-Benchmark results for NVIDIA V100 GPU across different models and inference engines.
+Benchmarks y conclusiones de modelos y motores de inferencia en **1× NVIDIA Tesla
+V100-PCIE-32GB** (Volta sm_70), setup Khazad-dum.
 
-## Sub-projects
+## Cómo elegir una carpeta
 
-- [rustingstrata](rustingstrata/) — RustingStrata benchmarks (Gemma 4, Qwen3, MoE models)
-- [lapilli](lapilli/) — Lapilli/Basalt→Volta benchmarks (prefill analysis)
-- [jimmymax](jimmymax/) — JimmaMax / 1Cat benchmarks (ashalliants vs jimmymax engines)
+- **[workflow/](workflow/)** — batería de casos de uso reales (análisis de biblioteca PDF,
+  edición de repos, consulta puntual) sobre el Qwen4-35B-A3B. **La más relevante si tu
+  trabajo es contexto largo + edición de código.**
+- **[rustingstrata/](rustingstrata/)** — RustingStrata (GGUF engine): bench sintético del
+  Qwen4-35B-Q4_K_M (v1.5.1 → v1.5.2) y comparativas Qwen3.6/Qwen3.8/Gemma 4/Inkling.
 
-## Summary
+## Histórico (motores ya retirados)
 
-All benchmarks run on 1x NVIDIA V100. Results cover throughput (tok/s), prefill times, and model comparisons across different inference engines.
+- **[ninfer vs 1cat](ninfer%20vs%201cat/)** — comparativa 1Cat-vLLM vs ninfer. **1Cat-vLLM
+  fue eliminado del deploy de la V100 (2026-11-29)**; se conserva como referencia de que
+  ninfer dobla su decode. Lapilli (Basalt→Volta) fue retirado por bajo rendimiento y su
+  carpeta se eliminó del repo.
+
+## Resumen ejecutivo
+
+- **ninfer** es el runtime por defecto en la V100: dobla el decode de los MoE (~130 vs
+  ~110 tok/s en el Qwen3.6-35B) a costa de parte del prefill.
+- **RustingStrata** gana el prefill claramente (~1721 vs 284-766 tok/s en el Qwen3.6),
+  pero pierde el decode; con el Qwen4-Q4 estable y completo (84 tok/s decode, 1513
+  prefill) es el plan B agnóstico de GGUF.
+- El **Qwen4-35B-A3B** corre coherente y completo en la V100 con RS 1.5.2 + el GGUF
+  ggml-org (tabla n-gram integrada); los packs UD degeneran.
+
+## Hardware / Entorno
+
+| Componente | Valor |
+|---|---|
+| GPU | 1× Tesla V100-PCIE-32GB (SM70), interfaz OCuLink (eGPU) |
+| CPU | Intel Core Ultra 9 285H (16 cores P+E) |
+| Driver / CUDA | 580.178.04 / contenedor `nvidia/cuda:12.8.1` (NVRTC = sm_70) |
+| Motores | RustingStrata (GGUF), ninfer (artefactos `.ninfer`, fork ashalliants) |

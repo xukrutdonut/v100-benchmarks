@@ -1,0 +1,2219 @@
+Coffin and Siris reported three patients with this 
+disorder in 1970, and Weiswasser and colleagues 
+reported an additional case in 1973. Also, several of 
+the patients described by Senior might represent 
+examples of this syndrome. More than 100 cases 
+have been reported.
+ABNORMALITIES
+Growth. Prenatal onset of mild-to-moderate growth 
+deficiency, delayed bone age.
+Performance. Moderate-to-severe intellectual dis-
+ability, severe speech impairment, moderate-to-
+severe hypotonia, seizures, autistic features.
+Craniofacial. Mild microcephaly, coarse facies, a 
+wide mouth with full lips, flat nasal bridge, 
+broad nasal tip, anteverted nares, long phil-
+trum, abnormal ears, bushy eyebrows, long eye-
+lashes, periorbital fullness, ptosis, high palate.
+Limbs. Hypoplastic to absent fifth finger and toe-
+nails, with lesser hypoplasia in other digits; 
+absence of terminal phalanges (particularly of 
+the fifth digit); lax joints with radial dislocation 
+at elbow; coxa valga; small patellae.
+Hair. Hypertrichosis with tendency to have sparse 
+scalp hair, low posterior hairline.
+Other. Visual problems, hearing loss, abnormal/
+delayed dentition, congenital heart defects 
+(patent ductus arteriosus, ventricular septal 
+defect, atrial septal defect, tetralogy of Fallot, 
+patent foramen ovale with aberrant pulmonary 
+vein), recurrent infections.
+OCCASIONAL ABNORMALITIES
+Ptosis of eyelids, hypotelorism, macroglossia, absent 
+tear ducts, preauricular skin tag, choanal atresia, 
+cleft palate, hemangioma, cryptorchidism, umbili-
+cal or inguinal hernias, short sternum, gastrointes-
+tinal anomalies (gastric and duodenal ulcer, 
+neonatal intussusception, intestinal malrotation, 
+gastric outlet obstruction secondary to redundant 
+gastric mucosa), short forearm, vertebral anomalies, 
+kyphosis, scoliosis, diaphragmatic hernia, Dandy-
+Walker anomaly of brain, hypoplasia or partial 
+agenesis of corpus callosum, small cerebellum, sim-
+plified gyral pattern, and in one patient abnormal 
+olivae and arcuate nuclei and cerebellar heteroto-
+pias, renal anomalies (hydronephrosis, microure-
+ters with stenosis of the vesicoureteral junction, 
+ectopic kidney), genital anomalies, including crypt-
+orchidism, hypospadias, and absent uterus, hypo-
+glycemia, premature thelarche.
+NATURAL HISTORY
+The degree of facial dysmorphism is variable, with 
+some patients exhibiting obvious coarseness and 
+others with only mild facial features. Feeding 
+T  Miscellaneous Syndromes
+COFFIN-SIRIS SYNDROME
+Hypoplastic to Absent Fifth Finger and Toenails, Coarse Facies
+Coffin-Siris Syndrome
+753
+T
+problems and recurrent upper and lower respiratory 
+tract infections are frequent during early life. Onset 
+of speech is severely delayed. The coarse facies may 
+not be present at birth. The sparse scalp hair 
+improves with age.
+ETIOLOGY
+De novo heterozygous mutations in ARID1B 
+mapping to 6q25 as well as SMARCB1 mapping to 
+22q11 have been identified in several individuals 
+with Coffin-Siris syndrome (CSS) by exome sequenc-
+ing. These genes encode subunits of the switch/
+sucrose nonfermenting (SWI/SNF) complex, which 
+acts as an epigenetic modifier by altering chromatin 
+structure, thereby facilitating the access of tran-
+scription factors to DNA. The study of these and 
+other genes encoding for other subunits of this 
+complex in a larger group of patients led to the 
+identification of mutations in one of six SWI/SNF 
+subunit genes, which are SMARCB1, SMARCA4, 
+SMARCA2, SMARCE1, ARID1A, and ARID1B, in 20 
+out of 23 individuals (87%) with CSS. Interestingly, 
+some of the patients lacked some typical CSS abnor-
+malities, such as hypoplastic or absent fingernails 
+or toenails. Deletions in ARID1B detected by array 
+comparative genomic hybridization have also been 
+reported in individuals with corpus callosum agen-
+esis, developmental delay with severe speech impair-
+ment, autism, and only incomplete phenotypic 
+features of CSS. This marked clinical variability and 
+its correlation with specific genotypes needs to be 
+further investigated. All mutations identified to 
+date follow an autosomal dominant inheritance 
+pattern, although autosomal recessive inheritance 
+remains suspected, based on several sibling pairs 
+born to unaffected parents.
+COMMENT
+Nicolaides-Baraitser syndrome (see Figure 1E), first 
+described in 1993, includes sparse hair, facial fea-
+tures similar to those seen in CSS short stature, 
+microcephaly, brachydactyly, interphalangeal joint, 
+swellings, epilepsy, and intellectual disability with 
+marked language impairment. This condition has 
+marked phenotypic similarities to the Coffin-Siris 
+syndrome, and the two conditions have been proven 
+allelic. Mutations in SMARCA2 have been found in 
+more than 80% of patients with Nicolaides-Baraitser 
+syndrome; the type and location of the mutations 
+most likely do not impair the SWI/SNF complex 
+assembly but may be associated with disrupted 
+ATPase activity.
+References
+Coffin GS, Siris E: Mental retardation with absent fifth 
+fingernail and terminal phalanx, Am J Dis Child 
+119:433, 1970.
+Senior B: Impaired growth and onychodysplasia: Short 
+children with tiny toenails, Am J Dis Child 122:7, 1971.
+Carey JC, Hall BD: The Coffin-Siris syndrome, Am J Dis 
+Child 132:667, 1978.
+DeBassio WA, Kemper TL, Knoefel JE: Coffin-Siris syn-
+drome: Neuropathologic findings, Arch Neurol 42:350, 
+1985.
+Bodurtha J, et al: Distinctive gastrointestinal anomaly 
+associated with Coffin-Siris syndrome, J Pediatr 109:
+1015, 1986.
+Levy P, Baraitser M: Coffin-Siris syndrome, J Med Genet 
+28:338, 1991.
+754
+T ■ Miscellaneous Syndromes
+Swillen A, et al: The Coffin-Siris syndrome: Data on 
+mental development, language, behavior and social 
+skills in 12 children, Clin Genet 48:177, 1995.
+McGhee EM, et al: Candidate region for Coffin-Siris syn-
+drome at 7q32-34, Am J Med Genet 93:241, 2000.
+Fleck BJ, et al: Coffin-Siris syndrome: Review and presen-
+tation of new cases from a questionnaire study, Am J 
+Med Genet 99:1, 2001.
+Coulibaly B, et al: Coffin-Siris syndrome with multiple 
+congenital malformations and intrauterine death: 
+Towards a better delineation of the severe end of the 
+spectrum, Eur J Med Genet 53:318, 2010.
+Schrier SA, et al: The Coffin-Siris syndrome: A proposed 
+diagnostic approach and assessment of 15 overlap-
+ping cases, Am J Med Genet A 158A:1865, 2012.
+Santen GW, et al: Mutations in SWI/SNF chromatin 
+remodeling complex gene ARID1B cause Coffin-Siris 
+syndrome, Nat Genet 44:379, 2012.
+Tsurusaki Y, et al: Mutations affecting components of the 
+SWI/SNF complex cause Coffin-Siris syndrome, Nat 
+Genet 44:376, 2012.
+Van Houdt JK, et al: Heterozygous missense mutations in 
+SMARCA2 cause Nicolaides-Baraitser syndrome, Nat 
+Genet 44:445, 2012.
+Coffin-Siris Syndrome
+755
+T
+E
+A
+B
+C
+D
+FIGURE 1.  Coffin-Siris syndrome. A–D, Note the 
+coarse face, wide mouth with full lips, long 
+eyelashes, and hypoplastic fifth fingernails.  
+E, Nicolaides-Baraitser syndrome. Note the 
+marked similarities to Coffin-Siris syndrome 
+including the sparse hair, coarse face, wide  
+mouth with full lips and long eyelashes..  
+(B, D, and E, Courtesy Dr. D. Bryan Hall, University 
+of Kentucky, Lexington.)
+756
+T ■ Miscellaneous Syndromes
+ETIOLOGY
+This disorder has an X-linked recessive inheritance 
+pattern. Mutations of plant homeodomain (PHD)-
+like finger gene (PHF6) located at Xq26-27 are 
+responsible. PHF6 is a zinc-finger gene of unknown 
+function, but a role of the protein in chromatin 
+remodeling has been suggested. Heterozygote 
+females fall into a spectrum of those without 
+any observable features to those with the abnor-
+malities of growth and craniofacial, ocular, and 
+skeletal features characteristic of this syndrome. 
+Performance ranges from moderate intellectual dis-
+ability (IQ 56–70) to above-average intelligence in 
+heterozygous females. The degree of skewing of 
+X-inactivation is not correlated with the severity of 
+the phenotype. Large deletions have been seen only 
+in females.
+References
+Börjeson M, Forssman H, Lehmann O: An X-linked, reces-
+sively inherited syndrome characterized by grave 
+mental deficiency, epilepsy, and endocrine disorder, 
+Acta Med Scand 171:13, 1962.
+Börjeson M, Forssman H, Lehmann O: Combination of 
+idiocy, epilepsy, hypogonadism, dwarfism, hypometabolism, 
+and morphologic peculiarities inherited as an X-linked reces-
+sive syndrome. Proceedings of the Second International Con-
+gress on Mental Retardation, Vienna (1961), Part I, Basel, 
+1963, Karger Publishers, p 188.
+Brun A, Börjeson M, Forssman H: An inherited syndrome 
+with mental deficiency and endocrine disorder: A 
+patho-anatomical study, J Ment Defic Res 18:317, 1974.
+Robinson LK, et al: The Börjeson-Forssman-Lehmann 
+syndrome, Am J Med Genet 15:457, 1983.
+Ardinger HH, Hanson JW, Zellweger HU: Börjeson-
+Forssman-Lehmann syndrome: Further delineation 
+in five cases, Am J Med Genet 19:653, 1984.
+Lower KM, et al: Mutations in PHF6 are associated with 
+Börjeson-Forssman-Lehmann syndrome, Nat Genet 
+32:661, 2002.
+Turner G, et al: The clinical picture of the Börjeson-
+Forssman-Lehmann syndrome in males and heterozy-
+gous females with PHF6 mutations, Clin Genet 65:226, 
+2004.
+Visootsak J, et al: Clinical and behavioral features of 
+patients with Börjeson-Forssman-Lehmann syn-
+drome with mutations in PHF6, J Pediatr 145:819, 
+2004.
+de Winter CF, et al: Behavioural phenotype in Börjeson-
+Forssman-Lehmann syndrome, J Intellect Disabil Res 
+53:319, 2009.
+Carter MT, et al: Further clinical delineation of the 
+Börjeson-Forssman-Lehmann syndrome in patients 
+with PHF6 mutations, Am J Med Genet A 149A:246, 
+2009.
+Berland S, et al: PHF6 deletions may cause Börjeson-
+Forssman-Lehmann syndrome in females, Mol Syndro-
+mol 1:294, 2011.
+In 1961, Börjeson and colleagues described an entity 
+of X-linked intellectual disability, epilepsy, hypogo-
+nadism, obesity, and dysmorphic facies seen in 
+three related males and three of their less severely 
+affected female relatives.
+ABNORMALITIES
+Growth. Height usually less than 50th percentile, 
+rarely below 3rd percentile. Moderate obesity 
+beginning in adolescence, may decrease in later 
+life,
+Performance. Moderate-to-severe intellectual dis-
+ability, with an IQ of 10 to 40, but milder cases 
+have been reported; supraspinal hypotonia; 
+markedly abnormal electroencephalograph, 
+with very poor alpha rhythms; seizures may be 
+present.
+Craniofacial. Head circumference is usually normal, 
+but macrocephaly or microcephaly can occur. 
+Coarse facies with prominent supraorbital 
+ridges and deep-set eyes, large (7.5–9 cm) but 
+normally formed ears.
+Eyes. Nystagmus, ptosis, and poor vision, with a 
+variety of retinal or optic nerve abnormalities.
+Genitalia. Small penis with small and soft or unde-
+scended testes and delayed secondary sexual 
+characteristics; hypogonadism appears to be 
+hypogonadotropic.
+Skeletal. Thick calvarium, small cervical spinal 
+canal, mild scoliosis, kyphosis, Scheuermann-
+like vertebral changes, metaphyseal widening 
+of the long bones and hands, hypoplastic distal 
+and middle phalanges, thin cortices.
+Other. Central nervous system (CNS) anomalies 
+due to a primary abnormality of neuronal 
+migration, soft and fleshy hands with tapering 
+fingers, broad feet with short and/or flexed toes, 
+gynecomastia/lipomastia, panhypopituitarism.
+NATURAL HISTORY
+From birth, these patients are hypotonic, with 
+severe developmental delay. Walking may begin as 
+late as 4 to 6 years and remains awkward. Speech is 
+limited to a few phrases at most. Behavior is usually 
+friendly but can be challenging and aggressive. The 
+characteristic facial appearance becomes apparent 
+in late childhood, concomitant with the onset of 
+obesity. There is no known unusual susceptibility 
+to health problems, although bronchopneumonia 
+was responsible for the demise of two of the original 
+patients at the ages of 20 and 44 years. Life span is 
+presumed to be normal. A sheltered environment is 
+necessary because of severe limitations of neurode-
+velopmental performance.
+BÖRJESON-FORSSMAN-LEHMANN SYNDROME
+Large Ears, Hypogonadism, Severe Mental Deficiency
+Börjeson-Forssman-Lehmann Syndrome
+757
+T
+FIGURE 1.  Börjeson-Forssman-Lehmann syndrome. A and B, A man with coarse face, prominent supraorbital ridges, 
+ptosis, and large ears. (From Robinson LK, et al: Am J Med Genet 15:487, 1983.)
+A
+B
+758
+T ■ Miscellaneous Syndromes
+abnormalities (74%), including renal tubular 
+acidosis, 
+decreased 
+creatinine 
+clearance, 
+increased blood urea nitrogen, histologic 
+abnormalities consisting of mesangiolipidosis.
+Genitalia. Hypogonadism.
+Endocrine. Decreased growth hormone, increased 
+testosterone, hypothyroidism, delayed puberty.
+Other. Cleft palate, shortened ulna, spina bifida 
+occulta, lack of normal increase in interpedicu-
+lar distance from L1–L5, abnormalities of 
+inner ear structures, clubfeet, craniosynostosis, 
+increased risk of pathologic early fractures 
+(particularly of lower limbs), thyroid cancer, 
+high-pitched voice, hypodontia, palatal and 
+gingival xanthomas, radioulnar synostosis, 
+pancreatic insufficiency.
+NATURAL HISTORY
+Most patients present with neonatal jaundice. Cho-
+lestasis (elevated serum bile acids), which develops 
+within the first 3 months in 44% and between 4 
+months and 3 years in the remainder, is manifested 
+by pruritus, acholic stools, xanthomata, or hepato-
+megaly. Intrahepatic bile duct paucity is often pro-
+gressive but may not be evident in newborns. 
+Progression to cirrhosis and liver failure occurs in 
+many. Transplantation is required in 15%. Long-
+term prognosis depends on severity and duration of 
+early cholestasis, severity of cardiovascular defects, 
+liver status as it relates to liver failure or portal 
+hypertension, and occurrence of intracranial bleed. 
+The 20-year predicted life expectancy is 75% for all 
+patients, 80% for those not requiring liver trans-
+plantation, and 60% for those who require liver 
+transplantation.
+ETIOLOGY
+This disorder has an autosomal dominant inheri-
+tance pattern with highly variable expressivity. 
+Mutations in JAG1 located within chromosome 
+band 20p12 are responsible in 89% of cases. Less 
+than 7% have a deletion of the entire JAG1 gene. 
+More than half are de novo mutations. Less than 1% 
+have mutations in a second gene, NOTCH2; no clear 
+phenotypic differences are known to be clearly 
+related to the gene involved. Classic diagnostic cri-
+teria combine the presence of bile duct paucity with 
+at least three of five systems affected: liver, heart, 
+skeleton, eye, and dysmorphic facies. However, 
+mutations in JAG1 are found in one third of patients 
+presenting with only one or two clinical features, 
+especially if the heart (2% tetralogy of Fallot, 4% 
+peripheral pulmonic stenosis) or liver is affected. 
+JAG1 encodes for a cell surface protein that is a 
+Initially described by Alagille and colleagues in 
+1969, this disorder was more completely delineated 
+in 1973 by Watson and Miller, who reported five 
+families with 21 affected individuals. Since then, 
+hundreds of cases have been described. Males and 
+females are affected equally.
+ABNORMALITIES
+General. Growth retardation (50%).
+Craniofacial. Typical facies (95%) consisting of 
+deep-set eyes, broad forehead, long straight 
+nose with flattened tip, prominent pointed 
+chin, small, low-set or malformed ears.
+Eyes. Posterior embryotoxon (abnormal promi-
+nence of the Schwalbe line, the line formed by 
+the junction of the Descemet membrane with 
+the uvea at the anterior chamber angle causing 
+the margin of the cornea to be opaque) in 88%, 
+Axenfeld anomaly (iris strands).
+Cardiac. Right-sided defects or pulmonary circula-
+tion defects; 67% have peripheral pulmonary 
+artery stenosis with or without associated 
+complex cardiovascular abnormalities, particu-
+larly tetralogy of Fallot.
+Skeletal. Butterfly-like vertebral arch defects (87%); 
+other vertebral defects, including hemiverte-
+brae and spina bifida occulta; rib anomalies.
+Hepatic. Paucity of intrahepatic interlobular 
+bile ducts (85%), chronic cholestasis (96%), 
+hypercholesterolemia.
+OCCASIONAL ABNORMALITIES
+General. Mild intellectual disability (16%).
+Eyes. Retinal degeneration, including chorioretinal 
+involvement and pigmentary clumping, stra-
+bismus, ectopic pupils, choroidal folds, anoma-
+lous optic disk or vessels, and refractive errors.
+Cardiac. Atrial septal defect, ventricular septal 
+defect, patent ductus arteriosus, coarctation of 
+the aorta.
+Vascular. Neurovascular accidents (15%); anoma-
+lies of the basilar, carotid, and middle cerebral 
+arteries; and Moyamoya syndrome. Reno-
+vascular anomalies, middle aortic syndrome, 
+hypertension.
+Hands. 
+Short 
+distal 
+phalanges, 
+fifth-finger 
+clinodactyly.
+Liver. Extrahepatic biliary duct involvement (20%), 
+primary hepatocellular cancer.
+Renal. Structural abnormalities (39%), including 
+renal dysplasia, small hyperechoic kidney, ure-
+teropelvic obstruction, renal cysts. Functional 
+ALAGILLE SYNDROME (ARTERIOHEPATIC DYSPLASIA)
+Cholestasis, Peripheral Pulmonic Stenosis, Peculiar Facies
+Alagille Syndrome
+759
+T
+Spinner NB, et al: Cytogenetically balanced t(2;20) in a 
+two-generation family with Alagille syndrome: Cyto-
+genetic and molecular studies, Am J Hum Genet 55:238, 
+1994.
+Emerick KM, et al: Features of Alagille syndrome in 92 
+patients: Frequency and relation to prognosis, Hepa-
+tology 29:822, 1999.
+Krantz I, et al: Clinical and molecular genetics of Alagille 
+syndrome, Curr Opin Pediatr 11:558, 1999.
+Kamath BM, et al: Vascular anomalies in Alagille syn-
+drome: A significant cause of morbidity and mortal-
+ity, Circulation 109:1354, 2004.
+Bales CB, et al: Pathologic lower extremity fractures in 
+children with Alagille syndrome, J Pediatr Gastroenterol 
+Nutr 51:66, 2010.
+Kamath BM, et al: NOTCH2 mutations in Alagille syn-
+drome, J Med Genet 49:138, 2012.
+Guegan K, et al: JAG1 mutations are found in approxi-
+mately one third of patients presenting with only one 
+or two clinical features of Alagille syndrome, Clin 
+Genet 82:33, 2012.
+ligand for the Notch transmembrane receptor. 
+JAG1 and Notch are parts of the Notch signaling 
+pathway, which is critical for the regulation of cell 
+fate decisions.
+References
+Alagille D, et al: L’atrésie des voies biliaires intrahépa-
+tiques avec voies biliaires extrahépatiques perméables 
+chez l’enfant, J Par Pediatr 301, 1969.
+Watson GH, Miller V: Arteriohepatic dysplasia: Familial 
+pulmonary arterial stenosis with neonatal liver 
+disease, Arch Dis Child 48:459, 1973.
+Alagille D, et al: Hepatic ductular hypoplasia associated 
+with characteristic facies, vertebral malformations, 
+retarded physical, mental and sexual development, 
+and cardiac murmur, J Pediatr 86:63, 1975.
+Byrne JL, et al: Del(20p) with manifestations of arteriohe-
+patic dysplasia, Am J Med Genet 24:673, 1986.
+Alagille D, et al: Syndromic paucity of interlobular bile 
+ducts (Alagille syndrome or arteriohepatic dysplasia): 
+Review of 80 cases, J Pediatr 110:195, 1987.
+760
+T ■ Miscellaneous Syndromes
+A
+B
+FIGURE 1.  Alagille syndrome. A, A 112-year-old with 
+broad forehead and prominent chin. B–E, Note the 
+deep-set eyes; broad forehead; long, straight nose with 
+flattened tip and prominent chin. 
+Continued
+Alagille Syndrome
+761
+T
+C
+D
+E
+F
+FIGURE 1, cont’d.
+F, Note the xanthomas over the ear. 
+(B–F, Courtesy Dr. Ian Krantz, University of Pennsylvania.)
+762
+T ■ Miscellaneous Syndromes
+small thoracic cage. Pulmonary hypertension has 
+occurred.
+ETIOLOGY
+This disorder has an X-linked dominant inheritance 
+pattern. The vast majority of cases have been female 
+with variable expression even within families. Muta-
+tions in the gene FLNA, which encodes filamin A, a 
+protein that regulates reorganization of the actin 
+cytoskeleton, are responsible. The majority of 
+patients have had one of the three most common 
+mutations found within exon 22. All mutations 
+causing the disorder are presumed to cause a gain 
+of function of the gene product, by increasing the 
+affinity of filamin A for actin. Early lethality and a 
+much more severe phenotype have been docu-
+mented in males that were born to affected mothers. 
+Characteristic features in males include widely 
+spaced, prominent eyes; severe micrognathia; 
+omphalocele; hypoplastic kidneys; positional defor-
+mities of the hands and feet; cervicothoracic kypho-
+sis; thoracolumbar lordosis; bowing of the long 
+bones; and pseudoarthrosis of the clavicles. Severe 
+respiratory failure leads to death prenatally or 
+shortly after birth.
+COMMENT
+In addition to Melnick-Needles syndrome, gain-of-
+function mutations in FLNA are responsible for 
+oto-palato-digital syndrome, types I (OPDI) and II 
+(OPDII) and frontometaphyseal dysplasia, disor-
+ders with overlapping clinical phenotypes, which 
+have been referred to as the OPD spectrum 
+disorders.
+References
+Melnick JC, Needles CF: An undiagnosed bone dysplasia, 
+Am J Roentgenol Radium Ther Nucl Med 97:39, 1966.
+Coste F, Maroteaux P, Chouraki L: Osteoplasty (Melnick-
+Needles syndrome), Ann Rheum Dis 27:360, 1968.
+von Oeyen P, et al: Omphalocele and multiple severe con-
+genital anomalies associated with osteodysplasty 
+(Melnick-Needles syndrome), Am J Med Genet 13:453, 
+1982.
+Krajewska-Walasek M, et al: Melnick-Needles syndrome in 
+males, Am J Med Genet 27:153, 1987.
+Eggli K, et al: Melnick-Needles syndrome: Four new cases, 
+Pediatr Radiol 22:257, 1992.
+Robertson S, et al: Are Melnick-Needles syndrome and 
+oto-palato-digital syndrome type II allelic? Observa-
+tions in a four-generation kindred, Am J Med Genet 
+71:341, 1997.
+Verloes A, et al: Fronto-otopalatodigital osteodyspla-
+sia: Clinical evidence for a single entity encom­
+passing Melnick-Needles syndrome, otopalatodigital 
+This disorder was reported by Melnick and Needles 
+in 1966, and subsequently more than 50 cases have 
+been documented.
+ABNORMALITIES
+Growth. Short stature, with some exceptions.
+Craniofacial. Small facies with prominent hirsute 
+forehead with apparent craniofacial dispropor-
+tion, exophthalmos, prominent lateral margins 
+of the supraorbital ridges, mild hypertelorism, 
+full cheeks, small mandible with an obtuse 
+angle and hypoplastic coronoid process, late 
+closure of fontanels, thickening of calvarium 
+and dense base of skull, lag in paranasal sinus 
+development, micrognathia, malaligned teeth, 
+oligohypodontia.
+Limbs. Short upper arms, long fingers and toes.
+Imaging. Relatively small thoracic cage with irregu-
+lar ribbon-like ribs and short clavicles with 
+wide medial ends and narrow shoulders; 
+bowing of humerus, radius, ulna, and tibia; 
+diaphyseal cortical irregularity; metaphyseal 
+flaring of long bones; coxa valga; genu valgum; 
+mild distal phalangeal hypoplasia and cone-
+shaped epiphyses; undermodeling of the pha-
+langes, metacarpals, and metatarsals; short 
+scapulae; and pectus excavatum; tall vertebrae 
+with anterior concavity in thoracic and lumbar 
+regions; pelvic hypoplasia with supra-acetabular 
+constriction; iliac flaring; kyphoscoliosis; joint 
+subluxations.
+OCCASIONAL ABNORMALITIES
+Sensorineural or conductive deafness with ossicular 
+or cochlear malformation; strabismus, coarse hair, 
+cleft palate, large ears, hoarse voice, ureteral stenosis 
+leading to hydronephrosis, hip dislocation, club-
+feet, pes planus, delayed motor development, short 
+stature, muscle hypotonia, limitations of elbow 
+extension, acro-osteolysis, mitral and tricuspid 
+valve prolapse, hyperlaxity of skin in males.
+NATURAL HISTORY
+Small face with prominent and hyperteloric-
+appearing eyes. Abnormal gait and bowing may be 
+the first evident signs of the disorder. Dental maloc-
+clusion is frequent, and with time, osteoarthritis of 
+the back or hip may become a problem. A con-
+tracted pelvis in the female may make vaginal 
+delivery difficult. Some affected females die in the 
+second or third decade from respiratory failure, and 
+frequent respiratory infections occur, due to the 
+MELNICK-NEEDLES SYNDROME
+Prominent Eyes, Bowing of Long Bones, Ribbon-Like Ribs
+Melnick-Needles Syndrome
+763
+T
+Robertson SP: Otopalatodigital syndrome spectrum dis-
+orders: Otopalatodigital syndrome types 1 and 2, 
+frontometaphyseal dysplasia and Melnick-Needles 
+syndrome, Eur J Hum Genet 15:3, 2007.
+Foley C, et al: Expansion of the spectrum of FLNA muta-
+tions associated with Melnick-Needles syndrome, Mol 
+Syndromol 1:121, 2010.
+syndrome types 1 and 2, and frontometaphyseal dys-
+plasia, Am J Med Genet 90:407, 2000.
+Kristiansen M, et al: Phenotypic variation in Melnick-
+Needles syndrome is not reflected in X inactivation 
+patterns from blood or buccal smear, Am J Med Genet 
+108:120, 2002.
+Robertson SP, et al: Localized mutations in the gene 
+encoding the cytoskeletal protein filamin A cause 
+diverse malformations in humans, Nat Genet 33:487, 
+2003.
+A
+B
+FIGURE 1.  Melnick-Needles syndrome. A and B, Note 
+the exophthalmos, hypertelorism, full cheeks, small 
+mandible, and relatively small thorax. (Courtesy Dr. 
+William Nyhan, University of California, San Diego.)
+764
+T ■ Miscellaneous Syndromes
+Genitalia. In males, small penis and testes (88%), 
+hypospadias, 
+chordee, 
+cryptorchidism. 
+In 
+females, partial and complete vaginal atresia; 
+septate vagina; duplex uterus; hydrometrocol-
+pos; vesicovaginal fistula; hypoplastic fallopian 
+tubes, uterus, and ovaries.
+OCCASIONAL ABNORMALITIES
+Cardiac defects, dental anomalies, unilateral renal 
+agenesis and urologic anomalies, imperforate anus, 
+esophageal atresia with tracheoesophageal fistula, 
+diabetes mellitus, diabetes insipidus, clinodactyly of 
+the fifth finger, cystic dilatation of the intrahepatic 
+and common bile ducts, hepatic fibrosis, hirsutism, 
+hearing loss, Hirschsprung disease.
+NATURAL HISTORY
+The average age at diagnosis is 9 years. Obesity 
+begins to develop at approximately 2 to 3 years of 
+age. The intellectual disability is usually mild to 
+moderate. However, significant behavioral prob-
+lems occur in 33%, including immaturity, frustra-
+tion, disinhibition, and poor concentration/
+hyperactivity. Schizophrenia has been described in 
+some cases. Ataxia, poor coordination, and imbal-
+ance are common. The retinal dystrophy is atypical 
+in that the macula is affected early and generally 
+results in problems with night vision during child-
+hood, constricted visual fields, abnormalities of 
+color vision, and extinguished or minimal rod-and-
+cone responses on electroretinography. Visual 
+acuity deteriorates with age. Approximately 15% of 
+patients show an atypical retinal pigmentation by 5 
+to 10 years of age. However, by age 20, 73% of 
+patients are blind. Most patients have mild prob-
+lems in renal function with partial defects in urine 
+The variable manifestations of this syndrome were 
+initially described by Bardet and Biedl in the 1920s. 
+Subsequently, more than 500 cases have been 
+reported. This disorder is clearly different from the 
+condition described in 1865 by Laurence and Moon, 
+although it was referred to as the Laurence-Moon-
+Biedl syndrome in the third edition of this book.
+ABNORMALITIES
+Growth. Obesity (83%) with the majority below the 
+50th percentile for height.
+Performance. Slow development of expressive 
+speech, poor articulation. Intellectual disability 
+with verbal IQ of 79 or below in 77% and 
+performance IQ of 79 or below in 44%; IQ 
+correlates with visual handicap. Ataxia, poor 
+coordination. Mental illness or significantly 
+altered behavior and shallow affect are common.
+Craniofacial. Macrocephaly, bitemporal narrowing, 
+large ears, short and narrow palpebral fissures, 
+long philtrum, low nasal bridge, short nose, 
+midfacial hypoplasia, and mild retrognathia.
+Ocular. Retinal rod-cone dystrophy (100%), myopia 
+(75%), astigmatism (63%), nystagmus (52%), 
+glaucoma (22%), posterior capsular cataracts 
+(44%), mature cataracts or aphakia (30%), 
+typical retinitis pigmentosa (8%).
+Limbs. Postaxial polydactyly (58%) of hands, feet, or 
+both, unilateral or bilateral; syndactyly; brachy-
+dactyly of hands (50%); broad, short feet.
+Kidney. Nephronophthisis, including abnormal 
+calyces (95%), communicating cysts or diver-
+ticula (62%), fetal lobulations (95%), diffuse 
+cortical loss (29%), focal scarring (24%).
+BARDET-BIEDL SYNDROME
+Retinal Pigmentation, Obesity, Polydactyly
+Bardet-Biedl Syndrome
+765
+T
+intellectual disability, obesity, retinal dystrophy, 
+and deterioration of renal function. Significant dif-
+ficulty exists differentiating between the two disor-
+ders prior to 3 to 5 years of age. At that age, obesity, 
+retinal dystrophy, and intellectual disability begin 
+to manifest in Bardet-Biedl syndrome. Mutations in 
+several BBS genes are also responsible for Meckel-
+Gruber syndrome, Joubert syndrome, Senior-Loken 
+syndrome, and Leber congenital amaurosis. All of 
+these conditions are considered disorders of ciliary 
+function and are referred to as ciliopathies.
+References
+Bardet G: Sur un syndrome d’obesité infantile avec poly-
+dactylie et rétinite pigmentaire. (Contribution à 
+l’étude des formes cliniques de l’obesité hypophy-
+saire.) Faculté de Medicine de Paris, Thesis 470, 1920.
+Biedl A: Ein Geschwisterpaar mit adiposo-genitaler Dys-
+trophie, Dtsch Med Wochenschr 48:1630, 1922.
+McKusick VA, et al: Hydrometrocolpos as a simply inher-
+ited malformation, JAMA 189:813, 1964.
+Kaufman RL, et al: Family studies in congenital heart 
+disease II: A syndrome of hydrometrocolpos, postax-
+ial polydactyly and congenital heart disease, Birth 
+Defects Orig Artic Ser 8(5):85, 1972.
+Hurley RM, et al: The renal lesion of the Laurence-Moon-
+Biedl syndrome, J Pediatr 87:206, 1975.
+Green JS, et al: The cardinal manifestations of Bardet-
+Biedl syndrome: A form of Laurence-Moon-Biedl syn-
+drome, N Engl J Med 321:1002, 1989.
+Elbedour K, et al: Cardiac abnormalities in the Bardet-
+Biedl syndrome: Echocardiographic studies of 22 
+patients, Am J Med Genet 52:164, 1994.
+Beales PL, et al: New criteria for improved diagnosis of 
+Bardet-Biedl syndrome: Results of a population 
+survey, J Med Genet 36:437, 1999.
+Slavotinek AM, et al: Mutations in MKKS cause Bardet-
+Biedl syndrome, Nat Genet 26:15, 2000.
+Slavotinek AM, Biesecker LG: Phenotypic overlap of 
+McKusick-Kaufman syndrome with Bardet-Biedl syn-
+drome: A literature review, Am J Med Genet 95:208, 
+2000.
+concentration and renal tubular acidosis. Renal 
+failure occurs, requiring transplant in only 4%. 
+Hypertension is present in 60%. The hypogonadism 
+has been described as primary germinal hypoplasia 
+and as hypogonadotropic in type. Although only 
+two males have fathered children, females have 
+often given birth to children. Normal development 
+of secondary sexual characteristics is the rule in 
+women, but vaginal and uterine malformations may 
+be present. Irregular menstrual periods are common. 
+Asthma has occurred in 25% of cases. An increased 
+prevalence of renal malformations and renal cell 
+carcinoma has been described in unaffected rela-
+tives of affected individuals.
+ETIOLOGY
+Mutations in 17 independent Bardet-Biedl syn-
+drome (BBS) genes have been identified. The known 
+genes account for 80% of cases. Targeted high-
+throughput sequencing of all causal genes is an 
+efficient method for molecular testing due to the 
+high genetic heterogeneity. Bardet-Biedl syndrome 
+results primarily from ciliary dysfunction during 
+development. The previously held concept that 
+Bardet-Biedl syndrome is a Mendelian recessive dis-
+order may be too simplistic because, in at least some 
+cases (<10%), two mutations in one BBS gene and a 
+third mutation in another BBS gene are required for 
+manifestation of the clinical phenotype (oligogenic 
+triallelic inheritance). From a practical standpoint, 
+recurrence risk for unaffected parents who have had 
+one affected child is 25%.
+COMMENT
+The gene for BBS6 (MKKS), located on chromosome 
+20p12, encodes chaperonins and is also responsible 
+for McKusick-Kaufman syndrome, a disorder strik-
+ingly similar to Bardet-Biedl syndrome with over-
+lapping features including vaginal atresia, cardiac 
+defects, and postaxial polydactyly but lacking 
+766
+T ■ Miscellaneous Syndromes
+Beales PL, et al: Genetic interaction of BBS1 mutations 
+with other alleles at other BBS loci can result in non-
+mendelian Bardet-Biedl syndrome, Am J Hum Genet 
+72:1187, 2003.
+Mykytyn K, et al: Evaluation of complex inheritance 
+involving the most common Bardet-Biedl syndrome 
+locus (BBS1), Am J Hum Genet 72:429, 2003.
+Fan Y, et al: Mutations in a member of the Ras superfamily 
+of small GTP-binding proteins causes Bardet-Biedl 
+syndrome, Nat Genet 36:989, 2004.
+Moore SJ, et al: Clinical and genetic epidemiology of 
+Bardet-Biedl syndrome in Newfoundland: A 22-year 
+prospective, population-based, cohort study, Am J 
+Med Genet A 132:352, 2005.
+Leitch CC, et al: Hypomorphic mutations in syndromic 
+encephalocele genes are associated with Bardet-Biedl 
+syndrome, Nat Genet 40:443, 2008.
+Schaefer E, et al: Molecular diagnosis reveals genetic 
+heterogeneity for the overlapping MKKS and BBS 
+phenotypes, Eur J Med Genet 54:157, 2011.
+Redin C, et al: Targeted high-throughput sequencing for 
+diagnosis of genetically heterogeneous diseases: effi-
+cient mutation detection in Bardet-Biedl and Alstrom 
+syndromes, J Med Genet 2012 Jul 7. [Epub ahead of 
+print]
+Marion V, et al: Exome sequencing identifies mutations in 
+LZTFL1, a BBSome and smoothened trafficking regu-
+lator, in a family with Bardet-Biedl syndrome with 
+situs inversus and insertional polydactyly, J Med Genet 
+49:317, 2012.
+Bardet-Biedl Syndrome
+767
+T
+A
+B
+C
+FIGURE 1.  Bardet-Biedl syndrome. A, Male and female 
+siblings with retinal pigmentation and renal 
+insufficiency. B and C, Note the short, broad feet and 
+postaxial polydactyly of the hands. 
+768
+T ■ Miscellaneous Syndromes
+to vision and hearing deficits, but it may be severe 
+due to large contiguous gene deletions.
+ETIOLOGY
+This disorder has an autosomal dominant inheri-
+tance pattern with marked clinical and genetic het-
+erogeneity. Two main loci at 4q25 and 6p25 have 
+been identified. PITX2 encodes a homeodomain 
+transcription factor mapped to 4q25. Loss-of-func-
+tion mutations, whole gene deletions, and deletions 
+of an upstream regulatory region outside the coding 
+region are responsible for 40% to 55% of cases and 
+in almost 80% of cases in which dental or umbilical 
+defects are present. FOXC1, a forkhead transcription 
+factor located at 6p25, harbors mutations in 8% to 
+25% of ARS including missense, nonsense, and 
+frameshift mutations, whole gene deletions, and, 
+occasionally, duplications. Patients with FOXC1 
+duplications are more likely to develop severe glau-
+coma. Mutations in FOXC1 are associated with 
+heart and/or hearing defects.
+In addition, mutations or deletions of either of 
+these two genes underlie 5% to 10% of cases of iso-
+lated anterior segment dysgenesis.
+COMMENT
+Large deletions including one of the two causal 
+genes can cause more complex and severe pheno-
+types. The 6p25 recurrent subtelomeric deletion 
+syndrome including FOXC1 causes anterior segment 
+dysgenesis, hearing loss, congenital heart disease, 
+CNS malformations and hydrocephalus, develop-
+mental delay, and a characteristic facial appearance 
+with hypertelorism and downslanting palpebral fis-
+sures, in addition to features typical of ARS. In addi-
+tion, a condition termed De Hauwere syndrome, 
+with similar features and femoral head anomalies, 
+may represent a smaller deletion in this same region.
+References
+Rieger H: Beiträge zur Kenntnis seltener Missbildungen 
+der Iris, Arch Ophthalmol 133:602, 1935.
+Fitch N, Kaback M: The Axenfeld syndrome and the 
+Rieger syndrome, J Med Genet 15:30, 1978.
+Jorgensen RJ, et al: The Rieger syndrome, Am J Med Genet 
+2:307, 1978.
+Shields MB, et al: Axenfeld-Rieger syndrome: A spectrum 
+of developmental disorders, Ophthalmology 29:387, 
+1985.
+Semina EV, et al: Cloning and characterization of a novel 
+bicoid-related homeobox gene, RIEG, involved in 
+Rieger syndrome, Nat Genet 14:392, 1996.
+Craig JE, Mackey DA: Glaucoma genetics: Where are we? 
+Where will we go? Curr Opin Ophthalmol 10:126, 1999.
+The entity was first described by Axenfeld in 1920 
+in patients with posterior embryotoxon and corec-
+topia. Rieger reported the same condition in a series 
+of individuals with mesodermal dysgenesis of 
+cornea and iris. Although anterior segment dysgen-
+esis can occur in isolation, it is often associated with 
+systemic anomalies such as in the Axenfeld-Rieger 
+syndrome (ARS).
+ABNORMALITIES
+Ocular. Dysplasia of the iris (goniodysgenesis), 
+including iris hypoplasia, strands of tissue con-
+necting the iris to the posterior cornea (irido-
+corneal adhesions), prominent Schwalbe line 
+(posterior embryotoxon), abnormal placement 
+of pupil (corectopia), polycoria, glaucoma.
+Dentition. Hypodontia or oligodontia, most com-
+monly of maxillary deciduous and permanent 
+incisors and second premolars, conical or peg-
+shaped crowns of anterior teeth, shortened 
+roots, reduced gingival attachments, hypoplas-
+tic enamel, thickened frenulum.
+Craniofacial. Midface hypoplasia, broad flat nasal 
+bridge, short philtrum, thin upper lip and 
+larger everted lower lip, prognathic appearance.
+Other. Failure of involution of the periumbilical 
+skin (>50%),
+OCCASIONAL ABNORMALITIES
+Short stature or failure to thrive (13%); developmen-
+tal delay (21%); congenital heart defects (8%), includ-
+ing truncus arteriosus, mitral valve defects with 
+ruptured chordae, tricuspid valve defects, pulmonic 
+valve stenosis, bicuspid aortic valve, aortic valve ste-
+nosis, tetralogy of Fallot, and atrial septal defects; 
+Meckel diverticulum (13%); omphalocele (4%); 
+imperforate or anteriorly-placed anus (8%); hypo-
+spadias (4%); hearing loss (4%); cleft palate; abnor-
+mal sella turcica; growth hormone deficiency.
+NATURAL HISTORY
+In spite of the complex anterior segment anomalies, 
+vision can be almost normal, but a 50% to 60% risk 
+for glaucoma exists, usually in the second or third 
+decades but is occasionally congenital. The develop-
+ment of glaucoma is likely to be related to an arrest 
+late in development, causing reduced intertrabecu-
+lar spaces and a more compressed trabecular mesh-
+work, a mechanism similar to primary infantile 
+glaucoma. Periodic eye exams should start at birth. 
+Significant dental health problems can occur. Intel-
+lectual disability is unusual and commonly related 
+AXENFELD-RIEGER SYNDROME
+Iris Dysplasia, Hypodontia
+Axenfeld-Rieger Syndrome
+769
+T
+and DNA array analyses of three patients with chro-
+mosomal defects at 6p25, Am J Med Genet A 155A:2925, 
+2011.
+Chang TC, et al: Axenfeld-Rieger syndrome: New perspec-
+tives, Br J Ophthalmol 318, 2012.
+Reis LM, et al: PITX2 and FOXC1 spectrum of mutations 
+in ocular syndromes, Eur J Hum Genet 2012 May 9. 
+[Epub ahead of print]
+Amendt BA, et al: Rieger syndrome: A clinical, molecular, 
+and biochemical analysis, Cell Mol Life Sci 57:1652, 
+2000.
+Espinoza HM, et al: A molecular basis for differential 
+developmental anomalies in Axenfeld-Rieger syn-
+drome, Hum Mol Genet 11:743, 2002.
+Tonoki H, et al: Axenfeld-Rieger anomaly and Axenfeld-
+Rieger syndrome: Clinical, molecular-cytogenetic, 
+FIGURE 1.  Axenfeld-Rieger syndrome. This female patient has irregular pupils, hypodontia, maxillary hypoplasia with 
+malocclusion, and a short philtrum. The diagram depicts the transverse section of the ocular anterior chamber with a 
+normal angle on the left and the Rieger eye malformation on the right. Note the hypoplasia of the iris and the iris 
+strands. 
+Cornea
+Descemet
+membrane
+Lens
+Iris
+Iris strand
+Prominent
+Schwalbe
+ring
+Trabecular
+network
+Canal of
+Schlemm
+770
+T ■ Miscellaneous Syndromes
+stillbirths. Polyhydramnios occurs in 20%. Feeding 
+problems in infancy, often requiring prolonged 
+gavage, are common. Good response to human 
+growth hormone has been reported in some cases. 
+All patients learn to speak and acquire simple skills, 
+although developmental milestones are signifi-
+cantly delayed. The corneal opacities may diminish 
+during the first 6 months of life, but they never clear 
+enough to permit normal vision. Severe disruption 
+of the anterior chamber can lead to cataracts and 
+glaucoma at birth, but these complications usually 
+present later. Corneal transplantation for severe 
+bilateral corneal opacification prior to age 3 to 6 
+months to prevent amblyopia is performed in severe 
+cases. Simple separation of corneal adhesions has 
+been successful in mild cases.
+ETIOLOGY
+This disorder has an autosomal recessive inheri-
+tance pattern. Mutations in B3GALTL, which 
+encodes 
+the 
+transmembrane 
+protein 
+beta 
+1,3-galactosyltransferase-like, are responsible for 
+Peters’-plus syndrome which is therefore considered 
+a defect of O-glycosylation. Both loss-of-function 
+mutations and large deletions can occur, leading to 
+an absent or truncated protein with an inactive 
+catalytic domain. Most affected individuals tested 
+to date are homozygous for a hot spot splice site 
+mutation in intron 8 (c.660+1G>A).
+COMMENT
+Peters anomaly, a defect of the anterior chamber, 
+includes central corneal opacity (leukoma), thin-
+ning of the posterior aspect of the cornea, and iri-
+docorneal adhesions attached to the edges of the 
+leukoma. Peters anomaly usually occurs as an iso-
+lated defect in an otherwise normal individual. 
+However, it can occur as one feature of a multiple 
+malformation syndrome such as Peters’-plus 
+syndrome.
+References
+Van Schooneveld MJ, et al: Peters’-plus: A new syndrome, 
+Ophthal Paediatr Genet 4:141, 1984.
+Saal HM, et al: Autosomal recessive Robinow-like syn-
+drome with anterior chamber cleavage anomalies, Am 
+J Med Genet 30:709, 1988.
+Hennekam RCM, et al: The Peters’-plus syndrome: 
+Description of 16 patients and review of the litera-
+ture, Clin Dysmorphol 2:283, 1993.
+Maillette de Buy Wenniger-Prick LJJM, Hennekam RCM: 
+The Peters’ plus syndrome: A review, Ann Genet 45:97, 
+2002.
+This disorder was initially set forth in 1984 by Van 
+Schooneveld, who described 11 affected individuals 
+and introduced the term Peters’-plus syndrome. More 
+than 50 cases have now been reported.
+ABNORMALITIES
+Performance. Intellectual disability (83%) varying 
+from mild (34%) to moderate (20%) to severe 
+(26%). Autism spectrum disorders.
+Growth. Prenatal onset of growth deficiency; birth 
+length less than 3rd percentile for gestational 
+age in 82%; postnatal short limb growth defi-
+ciency in 100%, with adult height in females 
+ranging from 128 to 151 cm and in males 
+ranging from 141 to 155 cm.
+Craniofacial. Round face in childhood; prominent 
+forehead; hypertelorism; long philtrum; cupid-
+bow shape of upper lip; thin vermilion border; 
+small, mildly malformed ears; preauricular pits; 
+micrognathia; broad neck; cleft lip (45%), cleft 
+palate (33%).
+Eyes. Peters anomaly or other anterior chamber 
+cleavage disorder, narrow palpebral fissures, 
+nystagmus, cataracts, glaucoma. Eye involve-
+ment is frequently bilateral.
+Limb. Short limbs, primarily rhizomelic; decreased 
+range of motion at elbows; hypermobility of 
+other joints; broad, short hands and feet; fifth-
+finger clinodactyly.
+Other. Cardiac defects (<30%), including atrial and 
+ventricular septal defects and pulmonary ste-
+nosis, subvalvular aortic stenosis, and bicuspid 
+pulmonary valve; hydronephrosis; duplication 
+of kidneys; cryptorchidism.
+OCCASIONAL ABNORMALITIES
+Short lingular frenulum, microcephaly, macro-
+cephaly, agenesis/hypoplasia of corpus callosum, 
+cerebellar hypoplasia, dilated lateral ventricles, 
+hydrocephalus, myelomeningocele, abnormal ossi-
+fication of the skull, upslanting palpebral fissures, 
+iris coloboma, mild cutaneous syndactyly, simian 
+crease, pes cavus, seizures, spastic diplegia, multi-
+cystic dysplastic kidneys, hypoplastic labia majora, 
+hypoplastic clitoris, hypospadias, abnormal fore-
+skin, vertebral anomaly, pectus excavatum, congeni-
+tal hypothyroidism.
+NATURAL HISTORY
+Prenatal lethality is suspected based on the fact 
+that 37% of couples with a child with Peters’- 
+plus syndrome have recurrent miscarriages and/or 
+PETERS’-PLUS SYNDROME
+Peters Anomaly, Short Limb Dwarfism, Mental Retardation
+Peters’-Plus Syndrome
+771
+T
+FIGURE 1.  Peters’-plus syndrome. A–D, A 15-month-old boy. Note the round face with prominent forehead, long 
+philtrum with cupid-bow shape of upper lip, and thin vermilion border. The corneal opacity noted in the right eye at 4 
+months (C) was markedly decreased by 15 months. (From Hennekam RCM, et al: Clin Dysmorphol 2:283, 1993, with 
+permission.)
+A
+B
+C
+D
+Lee KW, Lee PD: Growth hormone deficiency (GHD): A 
+new association in Peters’ Plus syndrome (PPS), Am J 
+Med Genet A 124A:388, 2004.
+Saskia AJ, et al: Peters Plus syndrome is caused by muta-
+tions in B3GALTL, a putative glycosyltransferase, Am 
+J Hum Genet 79:562, 2006.
+Zaidman GW, Flanagan JK, Furey CC: Long-term visual 
+prognosis in children after corneal transplant surgery 
+for Peters anomaly type I, Am J Ophthalmol 144:104, 
+2007.
+772
+T ■ Miscellaneous Syndromes
+Initially described in 1988 by Toriello and Carey, 
+these authors have collected at least 45 cases, 27 
+males and 17 females and 1 of unknown sex, aged 
+1 to 14 years. They have provided an excellent review 
+of the associated features in 2003.
+ABNORMALITIES
+Growth. Prenatal growth deficiency (15%), postnatal 
+growth deficiency in most cases.
+Performance. Hypotonia, moderate intellectual dis-
+ability (IQ 43–60).
+Craniofacial. Microcephaly, occasionally present 
+prenatally but most frequently of postnatal 
+onset; large fontanels with delayed closure; 
+telecanthus (lateral displacement of medial 
+canthi) and/or hypertelorism; short palpebral 
+fissures; sparse eyebrows, especially the medial 
+half; sparse eyelashes; short/small nose, ante-
+verted nares, and depressed nasal bridge; thin 
+lips, downturned corners of mouth, cleft hard 
+or soft palate, submucous cleft, high arched 
+palate; micrognathia with or without Robin 
+sequence; full cheeks; malformed ears (cupped, 
+simple, thick helix, posteriorly rotated, low-
+set); short neck; excess nuchal skin.
+Central Nervous System. Complete or partial 
+agenesis/hypoplasia of corpus callosum (82%), 
+cerebellar hypoplasia, Dandy-Walker malfor-
+mation, cerebral atrophy, dilated ventricles.
+Cardiovascular. Defects in approximately 80%, 
+including atrial septal defect, ventricular septal 
+defect, patent ductus arteriosus, pulmonary 
+valve stenosis, tetralogy of Fallot, hypoplastic 
+left heart, atretic mitral valve, double-outlet 
+right heart with type B interrupted aortic arch, 
+coarctation of the aorta, cardiomyopathy, 
+endocardial fibroelastosis.
+Other. Laryngeal/hypopharyngeal hypoplasia with 
+stridor and laryngomalacia, abnormal rib 
+number, brachydactyly, clinodactyly of fifth 
+fingers, proximally placed/adducted thumb, 
+camptodactyly, joint hypermobility, cryptor-
+chidism, hypospadias, genital hypoplasia.
+TORIELLO-CAREY SYNDROME
+Agenesis/Hypoplasia of Corpus Callosum, Robin Sequence, Short Palpebral Fissures
+OCCASIONAL ABNORMALITIES
+Dolichocephaly, brachycephaly, trigonocephaly, 
+craniosynostosis, 
+hydrocephalus, 
+colpocephaly, 
+electroencephalograph abnormalities, speech delay, 
+conductive and/or sensorineural hearing loss, 
+anotia, hypoplasia of optic disc, sparse, thin hair, 
+hyperkeratosis on dorsum of hands, downslanting 
+palpebral fissures, ptosis, Duane anomaly, vertebral 
+defects, clavicular defects, narrow chest, pectus 
+deformities, hypoplastic/dysplastic nails, pes varus, 
+calcaneovalgus, metatarsus adductus, hypermobile 
+joints, increased gap between first and second toes, 
+ureteropelvic junction obstruction, kidney hypo­
+plasia, pelvic kidney, omphalocele, diaphragmatic 
+hernia/eventration, pyloric stenosis, intestinal mal-
+rotation, Hirschsprung disease, micropenis, anteri-
+orly placed anus, inguinal and/or umbilical hernias, 
+hypopituitarism, hypothyroidism, eczema.
+NATURAL HISTORY
+Respiratory distress and obstructive apnea associ-
+ated with the Robin sequence as well as the 
+laryngeal/hypopharyngeal 
+anomalies 
+lead 
+fre-
+quently to serious airway compromise. Early death, 
+mostly within the first months, has occurred in 35%. 
+The survivors, who range from 1 year to 14 years, 
+are all developmentally delayed.
+ETIOLOGY
+An autosomal recessive inheritance pattern is most 
+likely. The causal gene remains unknown.
+References
+Toriello HV, Carey JC: Corpus callosum agenesis, facial 
+anomalies, Robin sequence, and other anomalies: A 
+new autosomal recessive syndrome, Am J Med Genet 
+31:17, 1988.
+Czarnecki P, et al: Toriello-Carey syndrome: Evidence for 
+X-linked inheritance, Am J Med Genet 65:291, 1996.
+Chinen Y, et al: Two sisters with Toriello-Carey syndrome, 
+Am J Med Genet 87:262, 1999.
+Wegner KJ, Hersh JA: Toriello-Carey syndrome: An addi-
+tional case and summary of previously reported cases, 
+Clin Dysmorphol 10:145, 2001.
+Toriello HV, et al: Toriello-Carey syndrome: Delineation 
+and review, Am J Med Genet A 123A:84, 2003.
+Toriello-Carey Syndrome
+773
+T
+FIGURE 1.  Toriello-Carey syndrome. A and B, A 3-year-old girl. Note the small chin, telecanthus, and thickened helix 
+of the ear. (From Toriello HG, Carey JC: Am J Med Genet 31:17, 1988, with permission.)
+A
+B
+FIGURE 2.  Toriello-Carey syndrome. A 3-year-old girl (A), an 11-month-old girl (B), the 6-year-old brother of the child 
+in B (C), a 7-year-old girl (D), an 11-year-old boy (E) and his 14-year-old brother (F). Note the short palpebral fissures, 
+ptosis/blepharophimosis, short small nose, full cheeks, downturned corners of the mouth, and micrognathia. (From 
+Toriello HV, et al: Am J Med Genet A 123A:84, 2003, with permission).
+A
+B
+C
+D
+F
+E
+774
+T ■ Miscellaneous Syndromes
+FINLAY-MARKS SYNDROME (SCALP-EAR-NIPPLE [SEN] SYNDROME)
+In 1978, Finlay and Marks reported 10 affected 
+members of a family with defects of the scalp, ears 
+and nipples inherited as an autosomal dominant 
+trait. Since then, more than 30 cases have been 
+reported. Also called scalp-ear-nipple (SEN) syn-
+drome, the abnormally shaped ears and the scalp 
+defect appear to be almost constant features, and 
+the nipple abnormalities are present in more than 
+50% of cases.
+ABNORMALITIES
+Craniofacial. Aplasia cutis congenita of scalp; 
+prominent and abnormally shaped ears with 
+hypoplastic tragus, antitragus, and lobule, 
+overfolding of the superior helix, and flattening 
+of the antihelix; telecanthus; broad nasal bridge 
+with excess skin over the glabella; bulbous 
+nasal tip; short columella.
+Skin. Rudimentary or absent nipples in both 
+males and females. Mild hypohidrosis with 
+reduced apocrine sweat glands; scanty hair, eye-
+lashes, and eyebrows; reduced pubic and axil-
+lary hair.
+Nails. Brittle dysplastic nails.
+Dentition. Irregular dental eruption and tooth size, 
+widely spaced upper central incisors, irregular 
+alveolar ridges in the newborn.
+Extremities. Partial cutaneous syndactyly of third 
+and fourth fingers and second and third toes, 
+camptodactyly of the fifth fingers.
+Renal and Urinary Tract. Renal agenesis or hypopla-
+sia, vesicoureteral reflux, pyeloureteral duplica-
+tion. 
+Secondary 
+renal 
+insufficiency 
+and 
+hypertension.
+OCCASIONAL ABNORMALITIES
+Rhombencephalosynapsis, coloboma of the lower 
+eyelids and/or iris, congenital cataract, Stahl defor-
+mity of the ear, prominent crus of the helix, natal 
+teeth, absence of ear wax, hypospadias, diabetes 
+mellitus, obesity, hair loss, hypertension, loss of 
+libido.
+NATURAL HISTORY
+The area of aplasia cutis congenita heals over the 
+first year with a lumpy surface consisting of bundles 
+of connective tissue. The scalp hair is sparse in that 
+area. Hypoplastic nipples are common. In some 
+cases, the breasts have not enlarged during preg-
+nancy, nor has lactation occurred. The excess skin 
+in the glabellar region has been excised and seen to 
+be lipomatous. The frequency of urinary defects 
+warrants investigation and follow-up in order to 
+prevent renal failure. Some cases suggest hyperten-
+sion may also be a primary feature. Diabetes at an 
+early age has been reported in only one family.
+ETIOLOGY
+Probable autosomal dominant inheritance. Both 
+sporadic and familial cases with vertical transmis-
+sion have been reported. However, a recent descrip-
+tion of siblings born to unaffected parents raises the 
+possibility of germline mosaicism or autosomal 
+recessive inheritance. The defective gene for this 
+syndrome has not been identified.
+References
+Finlay AY, Marks R: An hereditary syndrome of lumpy 
+scalp, odd ears and rudimentary nipples, Br J Dermatol 
+99:423, 1978.
+Plessis G, Le Treust M, Le Merrer M: Scalp defect, absence 
+of nipples, ear anomalies, renal hypoplasia: Another 
+case of Finlay-Marks syndrome, Clin Genet 52:231, 
+1997.
+Picard C, et al: Scalp-ear-nipple (Finlay-Marks) syndrome: 
+A familial case with renal involvement, Clin Genet 
+56:170, 1999.
+Sobreira NL, et al: Finlay-Marks (SEN) syndrome: A spo-
+radic case and the delineation of the syndrome, Am J 
+Med Genet A 140:300, 2006.
+Naik P, et al: Finlay-Marks syndrome: Report of two sib-
+lings and review of literature, Am J Med Genet A 
+158A:1696, 2012.
+Finlay-Marks Syndrome
+775
+T
+FIGURE 1.  Finlay-Marks syndrome. Note the broad nasal bridge with excess skin on the glabella, a bulbous nasal tip, 
+and a short columella (A). Large area of healing aplasia cutis congenita, with a lumpy surface (B). Abnormally shaped 
+ears, hypoplastic tragus, antitragus, and lobule, with overfolding of the superior helix (C). Thorax with areolas present 
+but hypoplastic and a midline thoracic scar from heart surgery (D), partial cutaneous syndactyly of the second and 
+third toes and dysplastic nails (E), and hypoplastic labia majora and clitoris (F). 
+A
+C
+D
+E
+F
+B
+776
+T ■ Miscellaneous Syndromes
+OCCASIONAL ABNORMALITIES
+Nystagmus, strabismus, ptosis, irregular patches of 
+dark iris pigmentation, microphthalmia, retinal 
+aplasia, iris/retinal/optic disc coloboma, dark 
+pigment clumps in blue irides, iris heterochromia, 
+bifid uvula, submucous cleft palate, cleft lip with or 
+without cleft palate, pyloric stenosis, cerebral 
+atrophy, poor hippocampal formation, pachygyria, 
+cerebellar hypoplasia, prominent interphalangeal 
+joints developing in adolescence, broad hallux, 
+duplicated hallux, deep palmar and plantar creases, 
+supernumerary 
+nipples, 
+skin 
+depigmentation, 
+biliary atresia, vaginal septum.
+NATURAL HISTORY
+The facial features, particularly the eyebrows and 
+the ear lobes shaped like “orecchiette pasta” are very 
+characteristic and can suggest the diagnosis in a 
+newborn with variable multiple major or minor 
+malformations, with or without Hirschsprung 
+disease. Mean age of walking is 4 years, and those 
+who walk are ataxic. Some remain nonambulatory. 
+Most children develop only limited speech, although 
+some communicate successfully with signing. The 
+age of onset of seizures has varied from several 
+months to over 10 years, and some have been diffi-
+cult to control.
+ETIOLOGY
+Most cases have been sporadic, resulting from a de 
+novo deletion (20%) or loss-of-function heterozy-
+gous mutation (80%) of the ZEB2 gene located on 
+chromosome 2q22, which encodes for SIP1 (Smad 
+interacting protein 1). Sibling recurrence is thus 
+likely to be very low but has been reported in at 
+least four pairs of siblings, and both somatic 
+and germline mosaicism in one parent have been 
+proven. From these figures, recurrence risk can be 
+estimated as high as 2.3% (4/175). Patients with 
+large ZEB2 deletions tend to a more severe pheno-
+type with colon aganglionosis involving longer seg-
+ments. ZEB2 appears to be involved in neural 
+crest–derived  cells, CNS, heart septation, and 
+midline development.
+COMMENT
+Because of the wide-based gait, typical stance 
+with arms held flexed at the elbows and hands up, 
+smiling face and lack of speech, this disorder should 
+be considered in patients thought to have Angel-
+man syndrome for whom the diagnosis is not 
+confirmed.
+This disorder was initially described in six patients, 
+with a distinctive facies, intellectual disability, and 
+microcephaly, five of whom had Hirschsprung 
+disease. Close to 200 cases have been reported.
+ABNORMALITIES
+Growth. Postnatal onset of short stature (50%), 
+slender build.
+Performance. Moderate-to-severe intellectual dis-
+ability, early hypotonia, ataxic gait, speech dis-
+proportionately 
+delayed 
+relative 
+to 
+comprehension, happy demeanor with fre-
+quent smiling, stereotyped behavior, oral 
+behaviors such as chewing or mouthing objects 
+or body parts and grinding teeth, decreased 
+response to pain.
+Neurologic. Postnatal onset microcephaly (80%), 
+hypotonia, wide-based gait, elbows held in 
+flexed position with hands up, seizures or 
+abnormal electroencephalograph (73%), total 
+or partial agenesis of corpus callosum (43%), 
+ventriculomegaly.
+Facies. High forehead; frontal bossing; square face; 
+sparse hair; large, sparse and medially flared 
+eyebrows; hypertelorism, strabismus, epican-
+thal folds, deep-set large eyes; broad and low 
+nasal bridge; prominent nasal tip; prominent 
+columella, prominent vertical philtral ridges; 
+full or everted lower lip; upper lip full centrally 
+and thin laterally; posteriorly rotated ears with 
+large, uplifted ear lobes; puffy anterior neck, 
+excess nuchal skin; in late childhood, the face 
+and nose lengthen, the nasal bridge becomes 
+convex and the columella becomes more prom-
+inent, the philtrum appears short, and the chin 
+is long and pointed with obvious prognathism.
+Cardiac. Defects in 52%, including patent ductus 
+arteriosus, atrial septal defect, ventricular 
+septal defect, tetralogy of Fallot, pulmonary 
+stenosis or atresia, pulmonary artery sling 
+(causing tracheal stenosis), aortic coarctation, 
+bicuspid aortic valve, aortic valve stenosis, and 
+interrupted aortic arch.
+Genitourinary. Hypospadias (52%); cryptorchidism 
+(36%); hooding of penis; webbed penis; bifid 
+scrotum; renal anomalies in boys, including 
+vesicoureteral reflux, hydronephrosis, pelvic 
+kidney, duplex kidney.
+Other. Hirschsprung disease (46%–57%), constipa-
+tion, slender tapered fingers, prominent finger-
+tip pads, pes planus, long toes, calcaneovalgus.
+MOWAT-WILSON SYNDROME
+Microcephaly, Distinctive Facies, Hirschsprung Disease
+Mowat-Wilson Syndrome
+777
+T
+Adam MP, et al: Clinical features and management issues 
+in Mowat-Wilson syndrome, Am J Med Genet A 
+140A:2730, 2006.
+Garavelli L, Mainardi PC: Mowat-Wilson syndrome, 
+Orphanet J Rare Dis 2:42, 2007.
+Cecconi M, et al: Recurrence of Mowat-Wilson syndrome 
+in siblings with a novel mutation in the ZEB2 gene, 
+Am J Med Genet A 146A:3095, 2008.
+Garavelli L, et al: Mowat-Wilson syndrome: Facial pheno-
+type changing with age: Study of 19 Italian patients 
+and review of the literature, Am J Med Genet A 
+149A:417, 2009.
+Ariss M, et al: Ophthalmologic abnormalities in Mowat-
+Wilson syndrome and a mutation in ZEB2, Ophthalmic 
+Genet 33:159, 2012.
+Evans E, et al: The behavioral phenotype of Mowat-Wilson 
+syndrome, Am J Med Genet A 158A:358, 2012.
+References
+Mowat DR, et al: Hirschsprung disease, microcephaly, 
+mental retardation and characteristic facial features: 
+Delineation of a new syndrome and identification of 
+a locus of chromosome 2q22-q23, J Med Genet 35:617, 
+1998.
+Wakamatsu N, et al: Mutations in SIP1, encoding Smad 
+interacting protein-1, cause a form of Hirschsprung 
+disease, Nat Genet 27:369, 2001.
+Zweier C, et al: “Mowat-Wilson” syndrome with and 
+without Hirschsprung disease is a distinct, recogniz-
+able multiple congenital anomalies-mental retarda-
+tion syndrome caused by mutations in the zinc finger 
+homeo box 1B gene, Am J Med Genet 108:177, 2002.
+Mowat DR, et al: Mowat-Wilson syndrome, J Med Genet 
+40:305, 2003.
+Wilson MJ, et al: Further delineation of the phenotype 
+associated with heterozygous mutations in ZFHX1B, 
+Am J Med Genet 119:257, 2003.
+778
+T ■ Miscellaneous Syndromes
+FIGURE 1.  Mowat-Wilson syndrome. A–D, Note the prominent nasal tip; upper lip, which is full centrally and thin 
+laterally; posteriorly rotated ears and large uplifted ear lobes; and prognathism, which develops in adolescence. 
+(Courtesy Dr. David Mowat, Sydney Children’s Hospital, New South Wales, Australia.)
+A
+B
+C
+D
+Mowat-Wilson Syndrome
+779
+T
+FIGURE 2.  A–C, The same individual at 3 years, 14 years, and 31 years of age, respectively. Note the high forehead, 
+square face, prominent nasal tip, and prognathism. (Courtesy Dr. David Mowat, Sydney Children’s Hospital, New South 
+Wales, Australia.)
+A
+B
+C
+780
+T ■ Miscellaneous Syndromes
+involving mother and child, suggesting both auto-
+somal recessive and autosomal dominant inheri-
+tance. The gene is unknown, and mutations in at 
+least four genes (MYF5, GSC, RUNX2, and TCOF1), 
+causing related craniofacial and thoracic defects, 
+have been ruled out. Clinical manifestations among 
+families suggestive of autosomal recessive and auto-
+somal dominant inheritance are similar.
+COMMENT
+The clinical manifestations of this disorder in the 
+newborn period are extremely variable and can be 
+limited to the Robin sequence. Thus, cerebro-costo-
+mandibular syndrome should be considered in new-
+borns with the Robin sequence who show more 
+serious respiratory problems, and the finding of rib 
+gaps and missing ribs will confirm this diagnosis.
+References
+Smith DW, Theiler K, Schachenmann G: Rib-gap defect 
+with micrognathia, malformed tracheal cartilages, 
+and redundant skin: A new pattern of defective devel-
+opment, J Pediatr 69:799, 1966.
+Doyle JF: The skeletal defects of the cerebro-costo- 
+mandibular syndrome, Irish J Med Sci (7th Ser) 2:595, 
+1969.
+McNicholl B, et al: Cerebro-costo-mandibular syndrome: 
+A new familial developmental disorder, Arch Dis Child 
+45:421, 1970.
+Silverman FN, et al: Cerebro-costo-mandibular syndrome, 
+J Pediatr 97:406, 1980.
+Tachibina K, et al: Cerebro-costo-mandibular syndrome, 
+Hum Genet 54:283, 1980.
+Leroy JG, et al: Cerebro-costo-mandibular syndrome with 
+autosomal dominant inheritance, J Pediatr 99:441, 
+1981.
+Hennekam RCM, et al: The cerebro-costo-mandibular 
+syndrome: Third report of familial occurrence, Clin 
+Genet 28:118, 1985.
+Burton EM, Oestreich AE: Cerebro-costo-mandibular syn-
+drome with stippled epiphysis and cystic fibrosis, 
+Pediatr Radiol 18:365, 1988.
+Plötz FB, et al: Cerebro-costo-mandibular syndrome, Am 
+J Med Genet 62:286, 1996.
+Van den Ende JJ, et al: The cerebro-costo-mandibular syn-
+drome: Seven patients and review of the literature, 
+Clin Dysmorphol 7:87, 1998.
+Nagasawa H, Yamamoto Y, Kohno Y: Cerebro-costo-man-
+dibular syndrome: Prognosis and proposal for classi-
+fication, Congenit Anom (Kyoto) 50:171, 2010.
+Su PH, et al: Exclusion of MYF5, GSC, RUNX2, and TCOF1 
+mutation in a case of cerebro-costo-mandibular syn-
+drome, Clin Dysmorphol 19:51, 2010.
+Oestreich AE, Stanek JW: Preautopsy imaging in cerebro-
+costo-mandibular syndrome, Pediatr Radiol 40:S50, 
+2010.
+This disorder was initially described by Smith and 
+colleagues in 1966. More than 75 cases have been 
+reported.
+ABNORMALITIES
+Performance. Intellectual disability and speech dif-
+ficulties are frequent among the survivors.
+Growth. Postnatal growth deficiency.
+Facies. Severe micrognathia with glossoptosis (the 
+Robin sequence) and short to cleft soft palate.
+Thorax. Bell-shaped small thorax with gaps between 
+posterior ossified rib and anterior cartilaginous 
+rib, seen on radiographs, that represent fibro-
+vascular replacement of bone/cartilage, espe-
+cially fourth to tenth ribs, most frequently at 
+the fifth rib; rudimentary ribs; anomalous rib 
+insertion to vertebrae; missing ribs, most often 
+the twelfth, first, and eleventh; vertebral 
+anomalies.
+OCCASIONAL ABNORMALITIES
+Microcephaly (25%), short neck, redundant skin 
+including pterygium colli, choanal atresia, dental 
+abnormalities (no tooth buds), indistinct speech, 
+conductive hearing loss, absence of auditory canals, 
+fifth-finger clinodactyly, malformed tracheal carti-
+lages, hypoplastic humerus, elbow hypoplasia, renal 
+cyst or ectopia, clubfoot, scoliosis, congenital hip 
+dislocation, sacral fusion, flask-shaped configura-
+tion of pelvis, hypoplastic sternum, clavicles, and 
+pubic rami, epiphyseal stippling of calcaneus, ven-
+tricular septal defect, porencephaly, corpus callosal 
+agenesis, dilated lateral ventricles, hydranenceph-
+aly, meningomyelocele, omphalocele.
+NATURAL HISTORY
+Approximately 25% have died in the neonatal period 
+and approximately 56% by 1 year of age, the major-
+ity as a result of severe respiratory insufficiency or 
+infection. Of those who survive, feeding and speech 
+difficulties are common, as well as intellectual dis-
+ability in one third to one half of cases, but no major 
+respiratory difficulties are expected beyond the first 
+year. The rib-gap defects resolve into pseudoarthro-
+ses with time. A significantly higher number of rib 
+defects is characteristic of lethal cases.
+ETIOLOGY
+At least twelve cases of familial inheritance have 
+been reported, five cases involving siblings, four 
+cases involving father and child, and three cases 
+CEREBRO-COSTO-MANDIBULAR SYNDROME
+Rib-Gap Defect with Small Thorax, Severe Micrognathia
+Cerebro-Costo-Mandibular Syndrome
+781
+T
+FIGURE 1.  Cerebro-costo-mandibular syndrome. Left, 
+Newborn showing severe micrognathia and incompletely 
+ossified aberrant ribs. (From Smith DW, et al: J Pediatr 
+69:799, 1966, with permission.) Right, A 4-year-old child. 
+(Right, From McNicholl B, et al: Arch Dis Child 45:421, 1970, 
+with permission.)
+782
+T ■ Miscellaneous Syndromes
+appear straight and aligned with no additional 
+points of irregular fusions; irregular and prom-
+inent vertebral pedicles, appearing on X-rays 
+like a “tramline,” short rigid neck due to cervi-
+cal vertebral fusions, and low posterior hairline; 
+pectus carinatum; increased anteroposterior 
+chest diameter; lordosis; kyphoscoliosis.
+Limbs. Normal with impression of being long.
+Other. Protuberant abdomen, inguinal hernia, 
+umbilical hernia.
+OCCASIONAL ABNORMALITIES
+Cleft soft palate, cryptorchidism, hydronephrosis 
+with ureteral obstruction, double collecting system, 
+bilobed bladder, absent external genitalia, anal and 
+urethral atresia, uterus didelphys, cerebral polygy-
+ria, neural tube defects, atrial septal defects, single 
+umbilical artery, talipes equinovarus,
+NATURAL HISTORY
+Significant thoracic restriction occurs in approxi-
+mately 60% of newborns, resulting in some type of 
+respiratory distress. Infants with STD have a nearly 
+44% mortality rate by the end of infancy. For survi-
+vors, respiratory infections should be treated vigor-
+ously, and orthopedic and surgical management of 
+spine deformities should continue. Scoliosis is not 
+common because of the bilateral symmetric fusion 
+of the ribs at the costovertebral junction, but it can 
+Jarcho and Levin described this disorder in 1938. 
+Although Jarcho-Levin syndrome has been used as 
+an umbrella term for autosomal recessive dysostosis 
+of the spine and ribs, it should be used specifically 
+for spondylothoracic dysostosis (STD). It occurs 
+most frequently in Puerto Ricans of Spanish descent 
+and is caused by specific recurring mutations in a 
+single gene. The STD phenotype in Puerto Ricans 
+can be more severe, but it is not significantly differ-
+ent from that occurring in other populations, and 
+the causal gene is identical.
+ABNORMALITIES
+Growth. Short trunk dwarfism of prenatal onset. 
+Average height is 115.7 cm.
+Craniofacial. Prominent occiput in infancy that 
+becomes flat with brachycephaly in late child-
+hood; tendency to have broad forehead, wide 
+nasal bridge, anteverted nares, and upslant to 
+palpebral fissures. High palate.
+Thorax and Spine. Short thorax with severe shorten-
+ing of the spine, generalized vertebral segmen-
+tation defects (sickle-cell shaped vertebrae), 
+with “crab-like” rib cage, due to ribs that flare 
+in a fan-like pattern with extensive posterior 
+fusion at the vertebrocostal junction, some-
+times extending laterally. Anteriorly the ribs 
+JARCHO-LEVIN SYNDROME
+Spondylothoracic Dysostosis
+Jarcho-Levin Syndrome
+783
+T
+be severe in some cases. Early motor development 
+can be compromised, but cognition is normal.
+ETIOLOGY
+This disorder has an autosomal recessive inheri-
+tance pattern. Mutations in the mesoderm posterior 
+2 homologue gene MESP2 cause spondylothoracic 
+dysostosis. MESP2 mutations account for approxi-
+mately 90% of cases in Puerto Rico. All known muta-
+tions have occurred in exon 1. Those homozygous 
+for the founder Puerto Rican nonsense mutation, 
+p.Glu103X, seem to have a more severe phenotype 
+than compound heterozygotes (at least one mis-
+sense mutation) for other common mutations.
+COMMENT
+Spondylocostal dysostosis is defined by multiple 
+segmentation defects of the vertebrae (at least 10 
+segments affected) in combination with abnormali-
+ties of the ribs, which are malaligned, broadened, 
+bifid, with a variable number of irregular intercostal 
+rib fusions, and sometimes with a reduction in rib 
+number. The condition is less symmetric, the thorax 
+does not display a fan-like configuration, and it is 
+usually less severe in terms of respiratory complica-
+tions. However, on occasion, it also can be lethal in 
+early life. The inheritance is autosomal recessive, 
+with clinical and genetic heterogeneity. The four 
+genes involved cause somewhat different pheno-
+types, referred to as SCDO1 through SCDO4. A 
+single family with mutation in MESP2 (SCDO2), 
+the causal gene for STD, has been reported. 
+DLL3 (SCDO1), the most frequent causal gene, is 
+associated with abnormal segmentation through-
+out the entire vertebral column with smooth out-
+lines to the vertebral bodies referred to as the 
+“pebble beach sign” on radiographs seen in late 
+childhood. LFNG (SCDO3) causes the most severe 
+shortening of the spine, and HES7 (SCDO4) causes 
+malsegmentation of the entire spine, with a “tram-
+line sign,” leading to a phenotype similar but milder 
+than that seen in STD. These four genes play a sig-
+nificant role in the Notch signaling pathway 
+involved in somitic segmentation.
+References
+Jarcho S, Levin PM: Hereditary malformations of the ver-
+tebral bodies, Johns Hopkins Med J 62:216, 1938.
+Pérez-Comas A, García-Castro JM: Occipitofacial-cervico-
+thoracic-abdomino-digital dysplasia: Jarcho-Levin 
+syndrome of vertebral anomalies, J Pediatr 85:388, 
+1974.
+Poor MA, et al: Nonskeletal malformations in one of three 
+siblings with Jarcho-Levin syndrome of vertebral 
+anomalies, J Pediatr 103:270, 1983.
+Karnes PS, et al: Jarcho-Levin syndrome: Four new cases 
+and classification of subtypes, Am J Med Genet 40:264, 
+1991.
+Mortier GR, et al: Multiple vertebral segmentation defects: 
+Analysis of 26 new patients and review of the litera-
+ture, Am J Med Genet 61:310, 1996.
+Bannykh S, et al: Aberrant Pax1 and Pax9 in Jarcho-Levin 
+syndrome: Report of two Caucasian siblings and lit-
+erature review, Am J Med Genet A 120A:241, 2003.
+Turnpenny PD, et al: Novel mutations in DLL3, a somito-
+genesis gene encoding a ligand for the Notch signal-
+ling pathway, cause a consistent pattern of abnormal 
+784
+T ■ Miscellaneous Syndromes
+vertebral segmentation in spondylocostal dysostosis, 
+J Med Genet 40:333, 2003.
+Cornier AS, et al: Controversies surrounding Jarcho-Levin 
+syndrome, Curr Opin Pediatr 15:614, 2003.
+Cornier AS, et al: Phenotype characterization and natural 
+history of spondylothoracic dysplasia syndrome: A 
+series of 27 new cases, Am J Med Genet A 128A:120, 
+2004.
+Turnpenny PD, et al: Abnormal vertebral segmentation 
+and the notch signaling pathway in man, Dev Dyn 
+236:1456, 2007.
+Cornier AS, et al: Mutations in the MESP2 gene cause 
+spondylothoracic dysostosis/Jarcho-Levin syndrome, 
+Am J Hum Genet 82:1334, 2008.
+Jarcho-Levin Syndrome
+785
+T
+FIGURE 1.  Jarcho-Levin syndrome. A and B, Affected neonate with radiograph. (A, From Bannykh SI, et al: Am J Med 
+Genet 120:241, 2003, with permission; B, from Pérez-Comas A, García-Castro JM: J Pediatr 85:388, 1974.)
+A
+B
+786
+T ■ Miscellaneous Syndromes
+Imaging. Wormian bones, widened cranial sutures, 
+clavicular hypoplasia, acro-osteolysis, hypo-
+plastic distal phalanges, bell-shaped chest.
+Adipose tissue. Type A pattern lipodystrophy with 
+marked loss of subcutaneous fat from the 
+extremities and milder in the face, with normal 
+or slight excess in the neck and truncal regions. 
+Type B pattern generalized lipodystrophy 
+involves the face more severely, as well as the 
+trunk and extremities.
+Other. Metabolic syndrome, insulin resistance, 
+glucose intolerance, diabetes mellitus, hypertri-
+glyceridemia, acanthosis nigricans.
+OCCASIONAL ABNORMALITIES
+Neonatal tooth eruption, amorphous calcific depos-
+its, submetaphyseal erosions, vertebral beaking, cor-
+tical osteoporosis, scoliosis, and delayed healing of 
+fracture. Cataracts, hypospadias, delayed puberty, 
+hypogonadism, hepatomegaly, renal failure sec-
+ondary to focal mesangial scleroses, congenital 
+myopathy.
+NATURAL HISTORY
+Affected children are normal at birth. Characteristic 
+features of ocular proptosis, micrognathia, loss of 
+Described initially by Cavallazzi and colleagues as 
+an atypical form of cleido-cranial dysostosis, this 
+disorder has now been reported in more than 100 
+patients. Onset of phenotype commonly occurs 
+between 3 and 14 years and is slowly progressive, 
+but it can occur earlier and evolve faster depending 
+on the causal gene involved.
+ABNORMALITIES
+Growth. Postnatal onset of growth deficiency.
+Craniofacial. Prominent scalp veins, thin beak-like 
+nose with alar hypoplasia, hypoplastic facial 
+bones with prominent eyes, mandibular hypo-
+plasia, difficulty opening mouth.
+Limbs. Short, contracted fingers with short bulbous 
+distal phalanges of fingers and toes, with acro-
+osteolysis, and broad interphalangeal joints; 
+dystrophic nails; generalized joint limitations.
+Skin, Hair, Teeth. Thin, mottled, hyperpigmented 
+skin mostly in groin and axillae; progressive 
+thinning and atrophy of skin; prominently 
+visible superficial vasculature; premature loss 
+of teeth; dental crowding and malocclusion; 
+sparse, thin hair.
+MANDIBULOACRAL DYSPLASIA
+Short Stature, Mandibular Hypoplasia, Acro-Osteolysis
+Mandibuloacral Dysplasia
+787
+T
+metalloproteinase involved in post-translational 
+proteolytic cleavage of carboxy terminal residues of 
+farnesylated prelamin A to form mature lamin A. 
+Retention of unprocessed farnesylated prelamin A 
+in the nucleus is toxic to cells.
+COMMENT
+A broad range of disorders are caused by mutations 
+in the LMNA or the ZMPSTE24 gene, including 
+Hutchinson-Gilford syndrome (progeria), which is 
+caused by LMNA mutations and restrictive dermop-
+athy. The latter is lethal early in life and occurs with 
+null mutations in ZMPSTE24, leading to absent 
+residual function of the enzyme. At least some resid-
+ual enzyme activity is usually present in mandibu-
+loacral dysplasia, which explains the milder 
+phenotype.
+References
+Cavallazzi C, et al: Si du caso di disostosi cleido-cranica, 
+Rev Clin Pediatr 65:313, 1960.
+Teuconi R, et al: Another Italian family with mandibuloa-
+cral dysplasia: Why does it seem more frequent in 
+Italy? Am J Med Genet 24:357, 1986.
+Toriello HV: Mandibulo-acral dysplasia: Heterogeneity 
+versus variability, Clin Dysmorphol 4:12, 1995.
+Novelli G: Mandibuloacral dysplasia is caused by a muta-
+tion in LMNA-encoding lamin A/C, Am J Hum Genet 
+71:426, 2002.
+facial fat, and short bulbous distal phalanges usually 
+develop between 3 and 14 years and can lead to early 
+suspicion of the disorder. Later, growth deficiency 
+and progressive skeletal changes, involving primar-
+ily the clavicles, and digits with acro-osteolysis of 
+the medial end of the clavicles and the distal pha-
+langes (occurring earliest in the second digit). Loss 
+of subcutaneous fat leading to a prematurely aging 
+appearance occurs. Most health complications arise 
+from insulin resistance and diabetes mellitus, as 
+well as glomerulopathy.
+ETIOLOGY
+Mandibuloacral dysplasia (MAD) has an autosomal 
+recessive inheritance pattern. A mutation in the 
+lamin A/C gene (LMNA), which maps to chromo-
+some 1q21, was initially identified in all individuals 
+affected with this disorder. The most common defect 
+is a homozygous missense mutation (p.R527H) in 
+the C-terminal domain of lamin A/C, but different 
+homozygous or compound heterozygous patients 
+have been reported. The LMNA gene is responsible 
+for MAD in those families with partial lipodys-
+trophy (type A), but a second gene, ZMPSTE24, is 
+responsible for cases of MAD with earlier onset 
+(before 1 year of age). Those children have a more 
+rapidly progressive course, with a generalized 
+pattern of lipodystrophy (type B), severe glomeru-
+lopathy, more extensive skeletal changes, and sub-
+cutaneous calcifications. ZMPSTE24 encodes a zinc 
+788
+T ■ Miscellaneous Syndromes
+Cunningham VJ, et al: Skeletal phenotype of mandibuloa-
+cral dysplasia associated with mutations in ZMPSTE24, 
+Bone 47:591, 2010.
+Ahmad Z, et al: Early onset mandibuloacral dysplasia due 
+to compound heterozygous mutations in ZMPSTE24, 
+Am J Med Genet A 152A:2703, 2010.
+Agarwal AK, et al: Zinc metalloproteinase, ZMPSTE24, is 
+mutated in mandibuloacral dysplasia, Hum Mol Genet 
+12:1995, 2003.
+Simha V, et al: Genetic and phenotypic heterogeneity in 
+patients with mandibuloacral dysplasia-associated 
+lipodystrophy, J Clin Endocrinol Metab 88:2821, 2003.
+Garavelli L, et al: Mandibuloacral dysplasia type A in 
+childhood, Am J Med Genet A 149A:2258, 2009.
+Mandibuloacral Dysplasia
+789
+T
+A
+B
+C
+D
+FIGURE 1.  Mandibuloacral dysplasia. A–D, A 10-year-
+old boy with a thin, beaked nose with alar hypoplasia; 
+hyperpigmented skin; loss of subcutaneous fat in the 
+extremities; fat accumulation in the trunk, face, and 
+submental region; bell-shaped chest; and camptodactyly. 
+(Figures 1B, 1C, 1E, and 1F in Ahmad Z et al, Am J Med 
+Genet A 152A:2703, 2010.)
+790
+T ■ Miscellaneous Syndromes
+serum triglycerides occur even in infancy, resulting 
+in chylomicronemia, eruptive xanthomas, and acute 
+pancreatitis. Low levels of high-density lipoprotein 
+cholesterol occur. Abnormal glucose tolerance and 
+diabetes appear during puberty. In the absence of 
+functional adipocytes, lipid is stored in other 
+tissues, including muscle and liver. Fatty infiltra-
+tion of the liver may lead to cirrhosis, and esopha-
+geal varices may become a fatal complication. Early 
+onset of diabetes mellitus and dyslipidemia may 
+result in atherosclerosis. Diabetic nephropathy and 
+retinopathy occur. Hypertrophic cardiomyopathy 
+occurs in 25% of cases and is a significant cause of 
+early mortality. Restriction of total fat intake main-
+tains normal triglyceride serum concentration. 
+Treatment with leptin is effective for the control of 
+hypertriglyceridemia and diabetes.
+ETIOLOGY
+Berardinelli-Seip Congenital Lipodystrophy (BSCL) 
+has an autosomal recessive inheritance pattern. 
+Mutations in the AGPAT2 gene encoding 1-acylg-
+lycerol-3-phosphate O-acyltransferase 2, located at 
+9q34, and BSCL2 encoding protein seipin, which 
+is of unknown function, are responsible for 95% 
+of cases. AGPAT2 is responsible for BSCL type 1 
+and BSCL2 for BSCL type 2. Individuals with BSCL 
+type 2 have lower serum leptin levels, a much higher 
+prevalence of intellectual disability, more frequent 
+cardiomyopathy, and an earlier onset of diabetes 
+than those with BSCL type 1.
+COMMENT
+Congenital generalized lipodystrophy types 3 and 4, 
+caused by mutation in two additional genes (CAV1 
+and PTRF, respectively), can be distinguished due to 
+the presence of myopathy with elevation of serum 
+creatine kinase.
+References
+Berardinelli W: An undiagnosed endocrinometabolic syn-
+drome: Report of two cases, J Clin Endocrinol Metab 
+14:193, 1954.
+Seip M, Trygstad O: Generalized lipodystrophy, Arch Dis 
+Child 38:447, 1963.
+Senior B, Gellis SS: The syndromes of total lipodystrophy 
+and of partial lipodystrophy, Pediatrics 33:593, 
+1964.
+Oserd S, et al: Decreased binding of insulin to its receptor 
+in patients with congenital generalized lipodystro-
+phy, N Engl J Med 296:245, 1977.
+Berardinelli reported this unusual lipodystrophic 
+syndrome in 1954.
+ABNORMALITIES
+Performance. Mild-to-moderate intellectual disabil-
+ity is a variable feature, dependent on the spe-
+cific genetic etiology.
+Growth. Accelerated growth and maturation during 
+early childhood, final height is normal or 
+slightly above normal, slight enlargement of 
+hands and feet, phallic enlargement, muscle 
+hyperplasia, lack of metabolically active adipose 
+tissue from early life with relative sparing of 
+mechanical adipose tissue (i.e., in orbits, palms 
+and soles, crista galli, buccal region, tongue, 
+scalp, breasts, perineum, periarticular regions, 
+and epidural areas).
+Craniofacial. 
+Prominent 
+supraorbital 
+ridges, 
+prognathism, macroglossia. Progressive facial 
+lipoatrophy with prominent bony cheeks, thin 
+nose.
+Skin. Coarse with hyperpigmentation, especially in 
+axillae; variable acanthosis nigricans.
+Hair. Hirsutism with curly scalp hair, low frontal 
+and posterior scalp hairlines, not following a 
+secondary sexual pattern.
+Heart. Hypertrophic cardiomyopathy.
+Vascular. Large superficial veins mostly seen in the 
+limbs.
+Liver. Hepatomegaly with excess neutral fat and gly-
+cogen and eventual cirrhosis.
+Plasma. 
+Hyperlipidemia, 
+hypertriglyceridemia, 
+insulin-resistant diabetes mellitus.
+Other. Umbilical hernia.
+OCCASIONAL ABNORMALITIES
+Corneal opacities, hyperproteinemia, hyperinsu-
+linemia, epiphyseal and metaphyseal bone cysts, 
+percussion myxedema, hyperhidrosis, clitoromeg-
+aly, amenorrhea, polycystic ovaries, precocious 
+puberty in females.
+NATURAL HISTORY
+Severe forms of this disorder may have prenatal 
+onset growth retardation. However, in most cases, 
+prenatal growth is normal, and accelerated growth, 
+voracious appetite, and increased metabolic rate 
+occur in early childhood. Muscle hypertrophy and 
+lipoatrophy cause an athletic appearance, even in 
+young children. Hyperinsulinemia and elevated 
+BERARDINELLI-SEIP CONGENITAL LIPODYSTROPHY 
+SYNDROME 
+(CONGENITAL GENERALIZED LIPODYSTROPHY)
+Lipoatrophy, Phallic Hypertrophy, Hepatomegaly, Hyperlipemia
+Berardinelli-Seip Congenital Lipodystrophy Syndrome
+791
+T
+FIGURE 1.  Berardinelli-Seip Lipodystrophy syndrome. A and B, A 2-year-old boy showing hypertrophied muscle and 
+relative lack of subcutaneous fat. (Courtesy Dr. Lynne M. Bird, Children’s Hospital, San Diego.)
+A
+B
+Garg A, et al: Peculiar distribution of adipose tissue in 
+patients with congenital generalized lipodystrophy, 
+J Clin Endocrinol Metab 75:358, 1991.
+Klein S, et al: Generalized lipodystrophy: In vivo evidence 
+of hypermetabolism and insulin-resistant lipid, 
+glucose and amino acid kinetic, Metabolism 41:893, 
+1992.
+Garg A, et al: Lipodystrophies, Am J Med 108:143, 2000.
+Agarwal AA, et al: Phenotypic and genetic heterogeneity 
+in congenital generalized lipodystrophy, J Clin Endo-
+crinol Metab 88:4840, 2003.
+Boutet E, et al: Seipin deficiency alters fatty acid delta9 
+desaturation 
+and 
+lipid 
+droplet 
+formation 
+in 
+Berardinelli-Seip congenital lipodystrophy, Biochimie 
+91:796, 2009.
+792
+T ■ Miscellaneous Syndromes
+DISTICHIASIS-LYMPHEDEMA SYNDROME
+Double Row of Eyelashes, Lymphedema
+ABNORMALITIES
+Eyes. Distichiasis, an extra row of eyelashes (com-
+plete or partial), arising from meibomian 
+glands (95%).
+Limbs. Lymphedema, predominantly from knee 
+downward (80% by age 30), often asymmetric, 
+can be unilateral; varicose veins (50%); yellow-
+ish, discolored nails.
+Other. Vertebral anomalies, epidural cysts, cardiac 
+defects, ptosis.
+OCCASIONAL ABNORMALITIES
+Short stature, microphthalmia, strabismus, partial 
+ectropion of lower lid, epicanthal folds, pterygium 
+colli, chylothorax, cleft palate (4%), bifid uvula, 
+micrognathia, Robin sequence, scoliosis/kyphosis, 
+cryptorchidism, double uterus, renal anomalies, 
+cardiac arrhythmia.
+NATURAL HISTORY
+The extra eyelashes may cause irritative ocular prob-
+lems, photophobia, and recurrent conjunctivitis. 
+The lymphedema usually becomes evident between 
+the ages of 5 and 20 years, especially at the time of 
+adolescence and sometimes for the first time during 
+pregnancy. Only in rare cases is it present in new-
+borns. Males develop lymphedema earlier and are 
+more prone to cellulitis. Varicosities are prominent 
+in half of the patients and require surgery. Some 
+degree of venous valve incompetence appears to be 
+present in all patients. The possibility of epidural 
+cysts with secondary neurologic or other complica-
+tions must always be considered in this disorder. 
+Eyelash removal or surgery for the lymphedema is 
+difficult to accomplish with good results; hence, 
+treatment is generally symptomatic and withheld 
+unless grossly indicated. Lubrication, cryotherapy, 
+and other methods can improve ocular symptoms. 
+Stockings or bandages for the lymphedema may 
+improve discomfort. Antibiotics should be used 
+promptly when injuries occur to prevent cellulitis.
+ETIOLOGY
+This disorder has an autosomal dominant inheri-
+tance pattern with marked variability of expression 
+and occasional non-penetrance for lymphedema or 
+distichiasis. Mutations in the forkhead family gene 
+FOXC2 located on chromosome 16q23 are respon-
+sible for at least 95% of families studied, but genetic 
+heterogeneity may be present, since no mutation or 
+linkage to the region has been found in a few famil-
+ial cases. Diagnosis in sporadic cases is often diffi-
+cult, because affected individuals might have only 
+one of the characteristic features.
+COMMENT
+Unlike other lymphedema syndromes that are char-
+acterized by a failure in development of lymphatic 
+structures, patients with distichiasis-lymphedema 
+syndrome have an increased number of lymphatic 
+vessels and inguinal lymph nodes, which do not 
+appear to function normally.
+References
+Falls HF, Kertesz ED: A new syndrome combining pte-
+rygium colli with developmental anomalies of the 
+eyelids and lymphatics of the lower extremities, Trans 
+Am Ophthalmol Soc 62:248, 1964.
+Robinow M, Johnson GF, Verhagen AD: Distichiasis-
+lymphedema: A hereditary syndrome of multiple con-
+genital defects, Am J Dis Child 119:343, 1970.
+Hoover RE, Kelley JS: Distichiasis and lymphedema: A 
+hereditary syndrome with possible multiple defects—
+a report of a family, Trans Ophthalmol Soc 69:293, 1971.
+Holmes LB, Fields JP, Zabriskie JB: Hereditary late-onset 
+lymphedema, Pediatrics 61:575, 1978.
+Schwartz JF, O’Brien MS, Hoffman JC: Hereditary spinal 
+arachnoid cysts, distichiasis, and lymphedema, Ann 
+Neurol 7:340, 1980.
+Temple IK, Collin JRO: Distichiasis-lymphoedema syn-
+drome: A family report, Clin Dysmorphol 3:139, 1994.
+Fang J, et al: Mutations in FOXC2 (MFH-1), a forkhead 
+family transcription factor, are responsible for the 
+hereditary lymphedema-distichiasis syndrome, Am J 
+Hum Genet 67:1382, 2000.
+Finegold DN, et al: Truncating mutations in FOXC2 cause 
+multiple lymphedema syndromes, Hum Mol Genet 
+10:1185, 2001.
+Brice G, et al: Analysis of the phenotypic abnormalities in 
+lymphoedema-distichiasis syndrome in 74 patients 
+with FOXC2 mutations or linkage to 16q24, J Med 
+Genet 39:478, 2002.
+Mellor RH, et al: Mutations in FOXC2 are strongly associ-
+ated with primary valve failure in veins of the lower 
+limb, Circulation 115:1912, 2007.
+Distichiasis-Lymphedema Syndrome
+793
+T
+A
+B
+FIGURE 1.  Distichiasis-lymphedema syndrome. 
+Distichiasis in the eye of this teenage girl (A) and 
+lymphedema in her leg (B). 
+794
+T ■ Miscellaneous Syndromes
+subset defects; unprotective antibody responses 
+to vaccination; neutropenia; hypogammaglob-
+ulinemia; lack of skin responses to several recall 
+antigens.
+Muscle. Myopathic changes, including fiber type 
+disproportion, type 1 fiber atrophy, and promi-
+nent central nuclei in atrophic fibers noted on 
+muscle biopsy. Increase in glycogen content. 
+On electron microscopy, redundancy of basal 
+lamina with material between layers suggesting 
+exocytosis of debris, vacuole-like areas and 
+dense bodies possibly of lysosomal origin. Myo-
+fibrils lacking in many fibers. Mitochondria of 
+variable size, distribution, and morphology.
+OCCASIONAL ABNORMALITIES
+Cleft lip and palate, hypospadias, hypotelorism, 
+hypertelorism, ostium secundum atrial septal 
+defect, lung hypoplasia.
+NATURAL HISTORY
+Survival beyond the first 4 years of life is unusual. 
+Sucking and swallowing difficulties with frequent 
+regurgitation lead to failure to thrive. Disturbance 
+of sleep-wakefulness circadian rhythms and impair-
+ments in phasic REM sleep parameters occur fre-
+quently. Multiple infections, including those of the 
+respiratory, urinary, and gastrointestinal tracts, as 
+well as conjunctivitis and skin and perineal abscesses 
+occur. Infections with Candida and Pseudomonas, as 
+well as progressive cardiomyopathy, are the main 
+causes of early death. Seizures can be resistant to 
+anticonvulsant therapy. No patient has been able to 
+walk or acquire expressive language other than bab-
+bling. Early treatment with beta-blockers may slow 
+the progression of cardiac deterioration. Intellec-
+tual disability has been consistently severe, with 
+little progression.
+ETIOLOGY
+A mutation in KIAA1632, on chromosome 18q12.3-
+q21.1, is responsible. KIAA1632 is the human homo-
+logue of the metazoan-specific autophagy gene 
+epg-5, encoding a key autophagy regulator impli-
+cated in the formation of autolysosomes. Autoph-
+agy is an evolutionary highly conserved lysosomal 
+degradation pathway. Analysis of 15 families 
+showed mutations in 13. The cases without muta-
+tions appeared to have longer survival and no car-
+diomyopathic manifestations. Vici syndrome is the 
+first example of a human multisystem disorder 
+associated with defective autophagy.
+Initially described in 1988 by Vici et al, del Campo 
+et al reported four additional patients in 1999, 
+among them affected male and female siblings, sug-
+gesting autosomal recessive inheritance. Twelve 
+patients have been reported to date, with a consis-
+tently severe phenotype.
+ABNORMALITIES
+Growth. Postnatal onset growth retardation, often 
+with severe failure to thrive.
+Performance. Profound developmental delay; poor 
+interaction with the environment; often unable 
+to acquire social smile or head control; hypoto-
+nia; seizures, with irregular spikes and wave 
+complexes in temporal, parietal, and occipital 
+areas, as well as hypsarrhythmia, on EEG. Pro-
+found cervicoaxial hypotonia with hyperex-
+tended neck posture, flexed lower limbs, and 
+clenched fists.
+Brain. Agenesis of the corpus callosum and septum 
+pellucidum, cerebral atrophy with enlarged 
+ventricles, hypoplasia of the cerebellar vermis 
+and pons, gyral anomalies such as heterotopias 
+or other forms of non-lissencephalic cortical 
+dysplasia, schizencephaly, delayed myelination, 
+opercular hypoplasia, hypoplasia of optic 
+nerves and chiasma.
+Craniofacial. Postnatal onset microcephaly, ptosis, 
+depressed nasal bridge, high palate, tented 
+upper lip, mild micrognathia. Mild coarsening 
+of facial features over time.
+Ocular. Congenital or acquired cataracts, hypopig-
+mented retina and iris, hypoplasia of macula 
+and optic disk, horizontal nystagmus, marked 
+visual disturbance, lack of light reflex, inconsis-
+tent visual fixation and tracking, slow or absent 
+visual evoked potentials, photophobia.
+Hearing. 
+Sensorineural 
+hearing 
+loss. 
+Startle 
+responses to noise are usually present.
+Skin and Hair. Hypopigmentation of the skin, 
+ranging from lighter complexion to complete 
+albinism. Fair, fine hair, sometimes silvery, 
+which tends to stand on end.
+Renal. Renal tubular acidosis.
+Cardiac. Cardiomegaly or dilated cardiomyopathy. 
+Elevation of serum cardiac enzymes.
+Immune System. Broad spectrum of defects ranging 
+from a combined immunodeficiency to a nearly 
+normal immunity. Lymphopenia associated 
+with different combinations of specific T-cell 
+VICI SYNDROME
+Agenesis of the Corpus Callosum, Hypopigmentation, Immunodeficiency
+Vici Syndrome
+795
+T
+involvement on muscle biopsy, Am J Med Genet A 
+152A:741, 2007.
+Finocchi A, et al: Immunodeficiency in Vici syndrome: A 
+heterogeneous phenotype, Am J Med Genet A 158A:434, 
+2012.
+Said E, et al: Vici syndrome—A rapidly progressive neuro-
+degenerative disorder with hypopigmentation, immu-
+nodeficiency and myopathic changes on muscle 
+biopsy, Am J Med Genet A 158A:440, 2012.
+Cullup T, et al: Recessive mutations in KIAA1632 cause 
+Vici syndrome, a multisystem disorder with defective 
+autophagy, Nat Genet 45:83, 2013.
+References
+Vici CD, et al: Agenesis of the corpus callosum, combined 
+immunodeficiency, bilateral cataract, and hypopig-
+mentation in two brothers, Am J Med Genet 29:1, 1988.
+del Campo M, et al: Albinism and agenesis of the corpus 
+callosum with profound developmental delay: Vici 
+syndrome, evidence for autosomal recessive inheri-
+tance, Am J Med Genet 85:479, 1999.
+Miyata R, et al: Sibling cases of Vici syndrome: Sleep 
+abnormalities and complications of renal tubular aci-
+dosis, Am J Med Genet A 143:189, 2007.
+McClelland V, et al: Vici syndrome associated with senso-
+rineural hearing loss and evidence of neuromuscular 
+FIGURE 1.  Vici syndrome. A–G, Clinical photographs from affected patients. There is marked generalized 
+hypopigmentation relative to the ethnic background (E, F). Coarsening of facial features with full lips and macroglossia 
+is noted in some older children (G). There is marked retinal hypopigmentation on fundoscopy (H). (Reprinted from 
+Cullup T, et al: Nat Genet 45:83, 2013.)
+A
+B
+C
+D
+E
+F
+G
+H

@@ -8,113 +8,77 @@
 
 | Motor | Tipo | Mejor decode | Mejor prefill | Estado |
 |---|---|---|---|---|
-| **ninfer (ashalliants 0.21.0)** | ninfer fork | **127.8 tok/s** (qwen3.6-35b-a3b) | **69.3 tok/s** | ✅ Motor principal |
-| **ninfer (jimmymax 1.8.0)** | ninfer fork | **136.7 tok/s** (gemma-4-26B) | **605 tok/s** (qwen38-35b) | ✅ Compatible -ninfer-v3 |
-| **RustingStrata 1.4.5** | GGUF (Rust/NVRTC) | **114 tok/s** (qwen3.6-35b) | **2730 tok/s** (pp4096) | ✅ Mejor GGUF |
-| **1Cat-vLLM 1.5.4** | vLLM fork | **92 tok/s** (qwen3.8-35b) | **117K tok/s** (pp32K) | ⚠️ Solo TP2/4 |
-| **Lapilli 0.8.0** | Basalt→Volta | **28 tok/s** (Flash-Next IQ3) | N/A | ❌ Retirado |
+| **ninfer (ashalliants)** | ninfer fork | **127.8 tok/s** (qwen3.6-35b-a3b) | ~284-766 | ✅ Motor principal |
+| **RustingStrata** | GGUF (Rust/NVRTC) | **114 tok/s** (qwen3.6-35b) | **2730 tok/s** (pp4096) | ✅ Motor GGUF/backup |
+| ~~1Cat-vLLM~~ | vLLM fork | 92 tok/s | 117K tok/s | ❌ Eliminado (2026-11-29) |
+| ~~Lapilli~~ | Basalt→Volta | 28 tok/s | N/A | ❌ Retirado |
+| ~~ninfer (jimmymax)~~ | ninfer fork | 136.7 tok/s (gemma-4-26B) | 605 tok/s | ❌ Eliminado (2026-11-28) |
 
 ---
 
 ## 1. Rendimiento decode (tok/s) — modelos comparables
 
-| Modelo | ninfer (ashalliants) | ninfer (jimmymax) | RustingStrata | 1Cat-vLLM | Lapilli |
-|---|---|---|---|---|---|
-| **qwen3.6/38-35B-A3B** (MoE) | **127.8** | 129.1 | 110-114 | 81-92 | — |
-| **gemma-4-26B-A4B** | — | **136.7** | — | — | — |
-| **qwen3.8-27b** | **35.2** | 14.9 | — | — | — |
-| **Inkling-2-Mini** (q8) | **73.0** | — | 36-43 | — | — |
-| **Flash-Next IQ3_XXS** | — | — | — | — | 23-28 |
+| Modelo | ninfer (ashalliants) | RustingStrata | 1Cat (retirado) | jimmymax (retirado) |
+|---|---|---|---|---|
+| **qwen3.6/38-35B-A3B** (MoE) | **127.8** | 110-114 | 81-92 | 129.1 |
+| **gemma-4-26B-A4B** | — | — | — | 136.7 |
+| **qwen3.8-27b** | **35.2** | — | — | 14.9 |
+| **Inkling-2-Mini** (q8) | **73.0** | 36-43 | — | — |
 
-**Conclusiones:**
-- **ninfer (ashalliants)** es el más rápido en decode para modelos MoE 35B (127.8 tok/s)
-- **jimmymax** gana en Gemma-4-26B (136.7 tok/s) pero no carga Inkling
-- **RustingStrata** queda a ~15% de ninfer en decode pero es el mejor GGUF
-- **1Cat-vLLM** es el más lento en decode single-stream (81-92 vs 130+ de ninfer)
-- **Lapilli** retirado: máximo 28 tok/s, solo IQ packs funcionan en V100
-
----
+**Conclusión:** ninfer (ashalliants) es el más rápido en decode de MoE 35B (~127.8 tok/s);
+RustingStrata queda a ~15% (110-114) pero es el mejor GGUF.
 
 ## 2. Rendimiento prefill (tok/s)
 
-| Motor | Prompt corto | Prompt largo | Notas |
-|---|---|---|---|
-| **RustingStrata** | 1721 (512 tok) | 2730 (4096 tok) | GGUF, sin offload |
-| **ninfer (jimmymax)** | 574-605 | — | qwen38-35b |
-| **ninfer (ashalliants)** | 69.3 | — | qwen3.6-35b |
-| **1Cat-vLLM** | 14.1K (3K prompt) | 117K (32K prompt) | Chunked prefill |
-| **Lapilli** | 199 | 730 | Flash-Next IQ3 |
+| Motor | Prompt corto (512) | Prompt largo (4096) |
+|---|---|---|
+| **RustingStrata** | **1721** | **2730** |
+| ninfer (ashalliants) | ~284-766 | — |
+| 1Cat (retirado) | 14.1K (chunked) | 117K |
+| Lapilli (retirado) | 199 | 730 |
 
-**Conclusiones:**
-- **1Cat-vLLM** domina en prefill largo (14K-117K tok/s con chunked prefill) — ventaja solo útil en multi-GPU
-- **RustingStrata** es el mejor GGUF en prefill (1721-2730 tok/s), ~3-4× ninfer
-- **ninfer (jimmymax)** tiene buen prefill (574-605 tok/s) para prompts cortos
-- **ninfer (ashalliants)** tiene prefill más lento (69.3 tok/s) pero mejor decode
+**Conclusión:** RustingStrata gana el prefill en GGUF (~1721-2730 tok/s, 3-6× ninfer);
+ninfer compensa con mejor decode. 1Cat solo dominaba el prefill en multi-GPU (ya eliminado).
 
 ---
 
-## 3. Compatibilidad de modelos
+## 3. Veredicto por escenario (1× V100)
 
-| Modelo | ninfer (ashalliants) | ninfer (jimmymax) | RustingStrata | 1Cat-vLLM | Lapilli |
-|---|---|---|---|---|---|
-| Qwen3.6-35B-A3B (GGUF Q4) | ✅ | ✅ | ✅ | ✅ NVFP4 | ❌ |
-| Qwen3.8-35B-A3B (NVFP4) | ✅ | ✅ | ❌ GGUF solo | ✅ | ❌ |
-| Gemma-4-26B-A4B (NVFP4) | ✅ | ✅ | ❌ GGUF solo | ❌ | ❌ |
-| Qwen3.8-27B (NVFP4) | ✅ | ✅ | ❌ GGUF solo | ✅ | ❌ |
-| Inkling-2-Mini (GGUF q8) | ✅ | ❌ | ✅ | ✅ GGUF | ❌ |
-| Flash-Next IQ3_XXS | ❌ | ❌ | ❌ GGUF solo | ❌ | ✅ |
+### Single-stream decode
+1. **ninfer (ashalliants)** — mejor decode MoE (127.8 tok/s), carga Inkling, tool-calling OK
+2. **RustingStrata** — mejor GGUF, ~15% más lento, gana en prefill
 
-**Reglas clave:**
-- **ninfer** (ashalliants + jimmymax): carga todos los formatos (-ninfer-v3, NVFP4, GGUF)
-- **RustingStrata**: solo GGUF, no NVFP4
-- **1Cat-vLLM**: NVFP4 (clean) y GGUF, no compressed-tensors mixto (bug NaN)
-- **Lapilli**: solo IQ cuantizados, NVFP4-F8 no tiene kernel sm_70
-
----
-
-## 4. Veredicto por escenario
-
-### Single-stream, 1× V100
-1. **ninfer (ashalliants)** — mejor decode (127.8 tok/s), carga Inkling, tool-calling OK
-2. **ninfer (jimmymax)** — mejor decode Gemma (136.7 tok/s), buen prefill corto
-3. **RustingStrata** — mejor GGUF, ~15% más lento que ninfer en decode
-
-### Prefill largo / contexto extenso
-1. **1Cat-vLLM** — 14K-117K tok/s con chunked prefill (pero solo útil en TP2/4)
-2. **RustingStrata** — 2730 tok/s en GGUF (mejor GGUF para contexto largo)
-
-### Multi-GPU (TP2/TP4)
-1. **1Cat-vLLM** — única ventaja real: prefill agregado 50-410× y concurrencia ~45%
-2. **ninfer** — suficiente para single-GPU, no necesita 1Cat
+### Prefill / contexto largo
+1. **RustingStrata** — 1721-2730 tok/s en GGUF
+2. **ninfer** — pasa aquello que no entra en el decode
 
 ### Inkling-2-Mini
-1. **ninfer (ashalliants)** — 73 tok/s (único motor que lo sirve bien en V100)
-2. **RustingStrata** — 36-43 tok/s (3× más lento)
+1. **ninfer (ashalliants)** — 73 tok/s (el único motor que lo sirve bien en V100)
+2. **RustingStrata** — 36-43 tok/s (~3× más lento)
 
 ---
 
-## 5. Decisiones tomadas
+## 4. Decisiones tomadas
 
 | Decisión | Razón |
 |---|---|
 | **Eliminar 1Cat-vLLM** | Decode inferior (81-92 vs 130+), NaN en compressed-tensors, solo útil en multi-GPU |
 | **Eliminar Lapilli** | Rendimiento muy bajo (23-28 tok/s), NVFP4 no funciona en V100 |
-| **Mantener ninfer (ashalliants)** | Motor principal: mejor decode, carga Inkling, tool-calling |
-| **Mantener ninfer (jimmymax)** | Compatible con -ninfer-v3, mejor decode Gemma, buen prefill corto |
-| **Mantener RustingStrata** | Mejor motor GGUF, útil como alternativa/backup |
+| **Eliminar ninfer (jimmymax)** | Fork descartado (2026-11-28); ashal-liants cubre lo mismo con mejor decode MoE |
+| **Motor principal: ninfer (ashalliants)** | Mejor decode, carga Inkling, tool-calling |
+| **Motor GGUF/backup: RustingStrata** | Mejor prefill y única vía GGUF fiable (Qwen4 incluido) |
 
 ---
 
-## 6. Configuración recomendada para Khazad-dum (1× V100)
+## 5. Configuración recomendada para Khazad-dum (1× V100)
 
 ```
-Motor principal: ninfer (ashalliants 0.21.0) → :8090
-  - Modelos: qwen3.6-35b-a3b, qwen3.8-27b, gemma-4-26B, inkling-2-mini
-  - Formato: -ninfer-v3 (GGUF con recipe inkling2_gguf)
-
-Motor GGUF alternativo: RustingStrata 1.4.5 → :8080
-  - Modelos: qwen3.6-35b-a3b (GGUF Q4_K_M), inkling-2-mini (GGUF IQ4_XS)
-  - Uso: backup, testing GGUF puro
-
-NO usar: 1Cat-vLLM (solo TP2/4), Lapilli (retirado)
+Motor principal : ninfer (ashalliants)     → :8090
+Motor GGUF/backup: RustingStrata           → :8080
+NO usar         : 1Cat-vLLM, Lapilli, jimmymax (eliminados/retirados)
 ```
+
+> **Qwen4-35B-A3B (2026-12-05):** corre coherente y completo en la V100 con **RustingStrata
+> 1.5.2 + GGUF ggml-org** (tabla n-gram integrada): decode 83.9/80.0, prefill 1513/1946.
+> Los packs UD degeneran. Ver [rustingstrata/README.md](rustingstrata/README.md) y
+> [workflow/README.md](workflow/README.md).

@@ -1,0 +1,1 @@
+Actúa como mantenedor del repo clinical-genetics. En el archivo codigo.py que se te adjunta, encuentra la función que valida entradas estructuradas (entrada_estructurada o similar). Añade validación: los campos obligatorios no pueden estar vacíos y el campo 'edad' debe ser un entero >= 0. Devuelve el diff exacto del cambio y explica en una línea qué validación añadiste.
