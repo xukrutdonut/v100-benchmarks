@@ -13,10 +13,16 @@ V100-PCIE-32GB** (Volta sm_70), setup Khazad-dum.
 
 ## Histórico (motores ya retirados)
 
-- **[ninfer vs 1cat](ninfer%20vs%201cat/)** — comparativa 1Cat-vLLM vs ninfer. **1Cat-vLLM
-  fue eliminado del deploy de la V100 (2026-11-29)**; se conserva como referencia de que
-  ninfer dobla su decode. Lapilli (Basalt→Volta) fue retirado por bajo rendimiento y su
-  carpeta se eliminó del repo.
+Las carpetas de los motores obsoletos se eliminaron para que el repo refleje solo el
+estado actual; sus conclusiones quedan resumidas aquí y en [COMPARATIVO.md](COMPARATIVO.md).
+
+- **1Cat-vLLM** — se probó (fork de vLLM orientado a Volta/SM70): decode inferior (81-92
+  vs 130+ tok/s de ninfer), NaN con compressed-tensors, y su única ventaja (prefill
+  14K-117K tok/s chunked) solo sirve en multi-GPU TP2/4. **Eliminado del deploy (2026-11-29).**
+- **Lapilli (Basalt→Volta)** — se probó: máx. 28 tok/s y solo IQ packs; NVFP4 no funciona
+  en V100. **Retirado por bajo rendimiento.**
+- **ninfer (jimmymax)** — fork descartado (2026-11-28); ashal-liants cubre lo mismo con
+  mejor decode MoE. Carpeta duplicada `jimmymax/` eliminada.
 
 ## Resumen ejecutivo
 
