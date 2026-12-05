@@ -33,21 +33,31 @@ El decode puro (tok/s) dice poco si tu trabajo es:
 > Los nombres de archivo reales de la biblioteca se sustituyeron por placeholders
 > (`manual_de_referencia`, `otro_manual`, …) para no exponer rutas ni volúmenes privados.
 
-## Resultados — RustingStrata 1.5.2 (Qwen4-35B-A3B-Q4_K_M, ggml-org)
+## Resultados — RustingStrata 1.5.2 vs ninfer (master #727), Qwen4-35B-A3B
 
-Serve: `ctx 131072`, `mtp 0`, 100% expertos residentes en los 32 GB.
+RS: `ctx 131072`, `mtp 0`, 100% expertos residentes · GGUF `Q4_K_M` (ggml-org).
+ninfer: `ctx 65536`, `kv-dtype int8`, `--ngram-ram-mib auto` · artefacto `UD-Q4_K_XL` (WarlaxZ).
+Prefill en tok/s: RS calculado (prefill neto); ninfer del log `req# done` (prompt/TTFT).
 
-| # | Prefill | Completion | Latencia total | Nota |
-|---|---|---|---|---|
-| 1 Análisis largo | 19,2k tok | 800 | **23,5 s** | JSON estricto correcto (envuelto en ```json```) |
-| 2 Edición repo | 3,6k tok | 900 | **14,6 s** | Diff bien formado `--- / +++ @@` |
-| 3 Consulta | 91 tok | 500 | **7,1 s** | 70,8 tok/s decode |
+| Caso | RS 1.5.2 (Q4_K_M) | ninfer (Q4_K_XL) |
+|---|---|---|
+| **1 análisis largo** (19.2k prefill) | **23.5 s** · prefill **~1580** · decode 70 | 53.8 s · prefill 457 · decode 68 |
+| **2 edición repo** (3.5k prefill) | **14.6 s** · prefill ~1570 | 19.4 s · prefill 495 · decode 74 |
+| **3 consulta corta** (90 tok) | 7.1 s · decode 70.8 | **6.0 s** · prefill 346 · **decode 86.4** |
 
-- **Prefill neto Caso 1**: ~12,2 s para 19,2k tokens → **~1570 tok/s**, consistente con el
-  bench sintético (1513).
-- El validador marca "no-JSON" en el Caso 1 por el ` ```json ` de apertura/cierre; el
-  contenido es JSON válido (falso negativo del script, no del modelo).
-- Caso 2 emite recuadros de diff clásicos, listos para aplicar a un repo.
+- **Coherencia**: ambos coherentes. (El primer intento de Q4_K_XL degeneró por un **fichero
+  corrupto** — descarga aria2 matada a mitad con `-c` preasignando huecos; `du`/`ls -l` mienten.
+  Re-descarga con `hf download` → SHA256 `OK`. Lección: verificar hash, no tamaño.)
+- **Prefill**: RS es ~3.5× el de ninfer (~1580 vs 457 tok/s) → domina el contexto largo.
+- **Decode corto**: ninfer gana (86.4 vs 70.8 tok/s).
+- El `valido JSON: False` de Caso 1 es **falso negativo del script** (valla ` ```json ` +
+  reasoning); el contenido es JSON válido. Los `in-body` vacíos son el script leyendo el campo
+  de contenido tras el reasoning.
+- **Tabla n-gram**: ninfer la carga en RAM `--ngram-ram-mib auto` **en background (lazy)**;
+  con tabla fría los primeros requests la pagan a disco (block reads → decode ~5-11 tok/s).
+  Requiere warmup (~6 requests largos) para ~100% residente y 0 block reads.
+- Nota: la columna ninfer del README anterior (prefill 284-766, decode 127) es del Qwen3.6
+  (motor 0.21); la de aquí es el Qwen4 real medido.
 
 ## Reproducir
 
@@ -63,5 +73,7 @@ tokenizador). Para el Caso 1 el serve debe soportar contexto >= ~20k tokens.
 
 ## Estado
 
-- [x] Baseline **RustingStrata 1.5.2** (datos arriba).
-- [ ] **ninfer `master` (PR #727)** — pendiente de build + artefacto; mismo script.
+- [x] Baseline **RustingStrata 1.5.2** (Q4_K_M, ggml-org).
+- [x] **ninfer `master` (#727)** con el `UD-Q4_K_XL` de WarlaxZ (re-descarga íntegra verificado).
+- [ ] Pendiente: banco de **batch/prefill largo** del ninfer con `--prefill-batch-tokens`
+  (el PR #727 lo añade para throughput por lotes; aquí se midió single-stream).
