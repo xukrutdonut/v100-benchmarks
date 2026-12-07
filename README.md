@@ -28,9 +28,9 @@ estado actual; sus conclusiones quedan resumidas aquí y en [COMPARATIVO.md](COM
 
 - **ninfer** es el runtime por defecto en la V100: dobla el decode de los MoE (~130 vs
   ~110 tok/s en el Qwen3.6-35B) a costa de parte del prefill.
-- **RustingStrata** gana el prefill claramente (~1721 vs 284-766 tok/s en el Qwen3.6),
-  pero pierde el decode; con el Qwen4-Q4 estable y completo (84 tok/s decode, 1513
-  prefill) es el plan B agnóstico de GGUF.
+- **RustingStrata** gana el prefill claramente (~1721 vs 284-766 tok/s en el Qwen3.6) y, con el
+  **Qwen4-Q4 + MTP head Q8_0 (RS 1.7.0, 07-dic)**, también el decode (~132 tok/s bench / ~101 tok/s
+  serve real; acceptance MTP 51-86 %), cerrando la brecha con ninfer.
 - El **Qwen4-35B-A3B** corre coherente y completo en la V100 con RS 1.5.2 + el GGUF
   ggml-org (tabla n-gram integrada); los packs UD degeneran.
 

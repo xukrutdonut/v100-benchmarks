@@ -131,3 +131,37 @@ ggml-org la integra y NO necesita `--ple`).
 - 3 shards REALES 32.9 GB en total (10.9 MB metadata + 27.99 GB + 4.90 GB). Cargado: `POST /api/load` `{"model":"qwen4-35b-a3b-q4km-ggml/Qwen4-35B-A3B-Q4_K_M-00001-of-00003.gguf"}`.
 - **Techo de ctx ≈ 573,440 tokens** (KV f16 19.5 MB/K-tok): cargado a `--ctx 573440`, 32006/32768 MiB VRAM (~760 MB libres), coherente; 9380/10240 expertos residentes (860 a CPU) → decode cae a ~33 tok/s. A `--ctx 4096` todo entra y decode sube a 79-84 tok/s.
 - **Trampa de descarga**: `du` y `ls -l` MIENTEN (aria2 preasigna huecos de ceros; `-c` sobre fichero ya dañado respeta los rangos "bajados"). Verificar con dd en varios offsets + md5 (4096 ceros = `620f0b67…`), no confiar en ETag de HF (claves de blob Xet, no sha256 del contenido).
+
+### Qwen4-35B-A3B-Q4_K_M (ggml-org) — RS 1.7.0 + MTP head Q8_0 (07-dic-2026)
+
+**Hallazgo: MTP 2 con el head companion Q8_0 gana +59-65 % de decode en esta V100.** El veredicto
+previo ("mtp 0 óptimo, el sidecar empeora") era un **artefacto del drift térmico**: runs monótonos
+(mtp 1, 2, 3 en orden) con la V100 bajando el SM clock bajo carga sostenida — el decode parecía caer
+con cada config cuando lo que caía era la temperatura/boost.
+
+Bench **A/B/A intercalado** (ctx 262144, kv q4, tg 128, reps 3, 70-71 °C, SM 1380 MHz constantes):
+
+| run | mtp | decode pp512 | decode pp4096 | prefill 512 / 4096 | MTP drafts |
+|---|---|---|---|---|---|
+| A1 (base) | 0 | 83.0 | 79.1 | 1456 / 1815 | 0 / 0 |
+| B (head Q8_0) | 2 | **132.3** | **130.4** | 1424 / 1775 | 483/561 (86.1 %) |
+| A2 (control) | 0 | 82.8 | 78.9 | 1412 / 1790 | 0 / 0 |
+
+A1 ≈ A2 confirma ausencia de drift; B = +59 % (pp512) / +65 % (pp4096).
+
+- El GGUF Q4_K_M **no trae head MTP**: `--mtp N` sin sidecar corre con `mtp:0` y `drafts 0/0` en el
+  JSON (el primer barrido del día midió eso sin saberlo). El head se descarga aparte:
+  `mtp-Qwen4-35B-A3B-Q8_0.gguf` (1,9 GB, ggml-org/Qwen4-35B-A3B-GGUF), en la carpeta del modelo.
+- Serve: `--mtp 2` **sin** `--mtp-model` → auto-discovery por carpeta ("loaded standalone MTP draft
+  head from companion GGUF (layer 40)"). **No hornear `--mtp-model` global**: aplica el head ajeno a
+  cualquier otro modelo y rompe su carga (verificado: el 27B falla `missing tensor
+  output_norm.weight` con el flag global; carga bien sin él).
+- Serve real (prompt 46 tok → 200 tok): **100.8 tok/s, acceptance MTP 51.5 %** — la prosa de bench da
+  86 %; el texto real ensancha las rutas de expertos (mismo caveat que el issue #251). El prompt cache
+  de 1.7.0 reusa KV entre turnos (13 tok cached en la 2ª request).
+- Método: benches de decode en esta V100 → **A/B/A intercalado + temperatura/clock por run**
+  (`nvidia-smi --query-gpu=temperature.gpu,clocks.sm`); `nvidia-smi -lgc` (fijar clock) exige root y
+  no está disponible sin sudo en Khazad-dum.
+- Datos: `mtp_A1_base.json`, `mtp_B2_head.json`, `mtp_A2_control.json` (strata.bench.v1);
+  `mtp_bench_prompt_real.txt` = prompt real de 65k tok sin repetición (referencia para el caveat del
+  primer request; el run con él del barrido previo quedó invalidado por el drift).
