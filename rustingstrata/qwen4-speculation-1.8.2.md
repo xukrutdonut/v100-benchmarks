@@ -84,12 +84,23 @@ note: loaded standalone DFlash2 draft model (layers=5, block=8, mask=248077,
 | modo | prosa | copia | herramienta | aceptación DFlash |
 |---|---|---|---|---|
 | MTP 2 (servido) | **95,7** | **132,2** | **116,8** | — (MTP 63 %) |
+| DFlash2, `--mtp 1` | 82,5 | 105,8 | 82,4 | 49 % prosa / 84 % copia |
+| DFlash2, `--mtp 2` | 80,2 | 127,8 | 81,8 | 33 % prosa / 80 % copia |
+| DFlash2, `--mtp 2` + suffix | 80,0 | 127,3 | 82,4 | 36 % prosa / 80 % copia |
+| DFlash2, `--mtp 3` | 68,5 | 132,4 | 71,5 | 23 % prosa / 75 % copia |
 | DFlash2, `--mtp 4` | 53,1 | 107,7 | 57,4 | 18 % prosa / 62 % copia |
 | DFlash2, `--mtp 7` | 39,9 | 94,8 | 45,2 | 18 % prosa |
-| DFlash2, `--mtp 7` + suffix | 39,7 | 94,4 | 44,2 | 18 % prosa |
 
-El motor carga el borrador, pero su aceptación sobre este target se hunde al 18 % y cada bloque
-verificado se paga: queda **~2× más lento** que MTP 2. Las cifras publicadas de DFlash2 (2,7-3,4×
+La curva es monótona: cada draft extra hunde la aceptación (49 % → 33 % → 23 % → 18 %) y el coste de
+verificar bloques que se rechazan se paga entero. El mejor punto de DFlash2 (`--mtp 1`) queda 13 % por
+debajo de MTP 2 en prosa y 29 % en llamadas a herramienta, con aceptación ya empatada (64 % global frente
+a 63 %): el borrador acierta lo mismo, pero cada paso cuesta más porque es un forward GQA de 5 capas por
+token propuesto. Añadir `suffix` sobre DFlash no cambia nada (la cascada `FlashCascade (DFlash +
+suffix/ngram)` acepta 36 % en prosa y no mueve el tok/s): el lookup ya no encuentra nada que DFlash no
+haya propuesto.
+
+El motor carga el borrador, pero ningún punto de `--mtp` gana: la mejor configuración (`--mtp 1`) queda
+13 % por debajo de MTP 2 y ~2× por debajo en cuanto se suben los drafts. Las cifras publicadas de DFlash2 (2,7-3,4×
 sobre decodificación autorregresiva) se miden contra el target con el que se entrenó el borrador
 (`RadixArk/Qwen4-35B-A3B-NVFP4` en GB300, o UD-Q4_K_XL en otras tarjetas), no contra nuestro
 `ggml-org Q4_K_M` en una V100. En la V100 autorregresivo son ~52 tok/s, así que ni con una aceptación
