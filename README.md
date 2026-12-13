@@ -9,7 +9,9 @@ V100-PCIE-32GB** (Volta sm_70), setup Khazad-dum.
   edición de repos, consulta puntual) sobre el Qwen4-35B-A3B. **La más relevante si tu
   trabajo es contexto largo + edición de código.**
 - **[rustingstrata/](rustingstrata/)** — RustingStrata (GGUF engine): bench sintético del
-  Qwen4-35B-Q4_K_M (v1.5.1 → v1.5.2) y comparativas Qwen3.6/Qwen3.8/Gemma 4/Inkling.
+  Qwen4-35B-Q4_K_M (v1.5.1 → v1.5.2), barrido de decodificación especulativa (MTP/DFlash2)
+  y **[prefill NInfer vs RustingStrata](rustingstrata/qwen4-ninfer-vs-rs-prefill.md)**
+  (resumen: NInfer 2,3-2,35k tok/s a 84k de contexto frente a 936 de RS).
 
 ## Histórico (motores ya retirados)
 
