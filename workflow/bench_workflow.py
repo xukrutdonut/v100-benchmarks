@@ -4,9 +4,10 @@ Mide en un serve OpenAI-compatible los 3 casos reales. Lo mismo correrá contra 
 import json, time, sys, urllib.request
 
 ENDPOINT = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8080/v1/chat/completions"
+MODEL = sys.argv[2] if len(sys.argv) > 2 else "x"
 
 def call(prompt, max_tokens=600):
-    body = json.dumps({"model": "x", "messages": [{"role": "user", "content": prompt}],
+    body = json.dumps({"model": MODEL, "messages": [{"role": "user", "content": prompt}],
                        "max_tokens": max_tokens, "temperature": 0}).encode()
     req = urllib.request.Request(ENDPOINT, data=body, headers={"Content-Type": "application/json"})
     t0 = time.time()
