@@ -104,6 +104,35 @@ El motor carga el borrador, pero ningún punto de `--mtp` gana: la mejor configu
 sobre decodificación autorregresiva) se miden contra el target con el que se entrenó el borrador
 (`RadixArk/Qwen4-35B-A3B-NVFP4` en GB300, o UD-Q4_K_XL en otras tarjetas), no contra nuestro
 `ggml-org Q4_K_M` en una V100. En la V100 autorregresivo son ~52 tok/s, así que ni con una aceptación
-perfecta habría 200 tok/s. El borrador queda en `~/modelos-local/qwen4-dflash2/` por si se quiere
-probar la variante `incoai` (afinada en contexto largo); el arnés lo mide con
-`rs-qwen4-recalibrate.py --dflash DIR`.
+perfecta habría 200 tok/s.
+
+### Cabeza convertida por el motor (Q8_0) y auditoría del repositorio
+
+`RadixArk/Qwen4-35B-A3B-Dflash2` (safetensors + `config.json`) convertida por el propio RS
+(`STRATA_DFLASH_Q8=1`): `converted DFlash safetensors -> model-dflash-q8_0.gguf (400,7 MiB, Q8_0)`,
+`mask=248077, target_layers=[19,23,27,31,35]`. Mismo resultado que la Q4_K_M de gufo — 83,0/108,2/80,0
+(`--mtp 1`), 80,5/129,5/79,8 (`--mtp 2`), 78,2/125,2/78,7 (`--mtp 2` + suffix) — con la aceptación de
+copia subiendo a 93 %. La cuantización de la cabeza no es el cuello de botella.
+
+Auditoría de `RustingStudio/RustingStrata` para Qwen4 + DFlash2:
+
+- **#192 (abierto)**: la única pieza pendiente de ese PR es el soporte de *hyper-connections densas* de
+  `qwen4exp` (despacho `dense_ffn` en `step_embed_hc`, levantar el bloqueo de GPU con `hc_n > 0 && !is_moe`,
+  `hc_write` en `Ffn::Dense`). Nuestro target es MoE A3B, así que no aplica. Sus otros dos puntos
+  (`dflash.logit_scale` como alternativa a `dflash.output_multiplier`, y el `<|MASK|>` por nombre) ya están
+  en main: el primero está en `src/model.rs:476`, y el `config.json` real trae `output_multiplier: 1.0` y
+  `mask_token_id: 248077`, que RS resuelve (lo imprime en el log).
+- **#113 (mergeado)**: la captura de features ya promedia los streams de hyper-connection (`hc_mix` con
+  gate constante → media, equivalente a `hc_stream_mean` de llama.cpp). Su propio autor avisa: «No serving
+  speedup is claimed... whether it helps a given workload is separate».
+- **#251 (abierto, sm_75)**: mismo veredicto que el nuestro en otra tarjeta CUDA — MTP 2 es el punto dulce
+  (bench 99 → 159 tok/s, MTP 3 baja). Y la advertencia clave: el decode de `bench` es **~3× el de `serve`**
+  en Qwen4 porque su prompt de prosa enruta un conjunto estrecho de expertos (100 % de aciertos de caché)
+  frente al 93 % de texto real. Las cifras de ~160-200 tok/s que circulan son de `bench`, no de servicio.
+- Las cifras de 2,7-3,4× de las tarjetas DFlash2 se miden en SGLang con verificación por bloques y
+  **concurrencia 64**: es serving por lotes. RS sirve un flujo.
+
+Conclusión: no hay nada que ajustar en el motor para que DFlash2 dé esos números en esta V100; el límite
+es el coste por paso del borrador a un solo flujo, no la metadata, la captura de features ni la
+cuantización de la cabeza.
+
