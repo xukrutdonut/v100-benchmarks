@@ -70,3 +70,29 @@ que antes del update (prosa / copia / herramienta):
 
 El update (mayoría de commits HIP/Arc/Vulkan/CPU y otros modelos) no mueve el Qwen4 en la V100, y la
 híbrida mantiene su ventaja en copia literal (+21 % sobre MTP 2) con prosa ya empatada.
+
+## Cabeza DFlash2 externa (`--draft-model`) — descartada (2026-12-13)
+
+RustingStrata 1.8.4 sí acepta un borrador DFlash2 para el target Qwen4. Probado con
+`gufo-org/Qwen4-35B-A3B-DFlash2-GGUF` (Q4_K_M, 240 MB, sha256 `a03cca1d…` verificado):
+
+```
+note: loaded standalone DFlash2 draft model (layers=5, block=8, mask=248077,
+      target_layers=[19, 23, 27, 31, 35], heads=16x128, kv=2, ff=6144)
+```
+
+| modo | prosa | copia | herramienta | aceptación DFlash |
+|---|---|---|---|---|
+| MTP 2 (servido) | **95,7** | **132,2** | **116,8** | — (MTP 63 %) |
+| DFlash2, `--mtp 4` | 53,1 | 107,7 | 57,4 | 18 % prosa / 62 % copia |
+| DFlash2, `--mtp 7` | 39,9 | 94,8 | 45,2 | 18 % prosa |
+| DFlash2, `--mtp 7` + suffix | 39,7 | 94,4 | 44,2 | 18 % prosa |
+
+El motor carga el borrador, pero su aceptación sobre este target se hunde al 18 % y cada bloque
+verificado se paga: queda **~2× más lento** que MTP 2. Las cifras publicadas de DFlash2 (2,7-3,4×
+sobre decodificación autorregresiva) se miden contra el target con el que se entrenó el borrador
+(`RadixArk/Qwen4-35B-A3B-NVFP4` en GB300, o UD-Q4_K_XL en otras tarjetas), no contra nuestro
+`ggml-org Q4_K_M` en una V100. En la V100 autorregresivo son ~52 tok/s, así que ni con una aceptación
+perfecta habría 200 tok/s. El borrador queda en `~/modelos-local/qwen4-dflash2/` por si se quiere
+probar la variante `incoai` (afinada en contexto largo); el arnés lo mide con
+`rs-qwen4-recalibrate.py --dflash DIR`.
