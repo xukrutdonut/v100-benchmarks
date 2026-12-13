@@ -25,17 +25,35 @@ Barrido de `--prefill-chunk` (NInfer): 4096 = 1.734/2.350/2.339 · 8192 = 1.713/
 
 ## Decode
 
-Medido con el servicio tal cual (tabla n-gram activa, `--spec none`, 400 tokens por petición,
-`temperature 0.7`), leyendo el `decode tok/s` que reporta el propio motor:
+Medido con el servicio tal cual, 400 tokens por petición, `temperature 0.7`, leyendo el
+`decode tok/s` y la aceptación que reporta el propio motor.
+
+**Sin especulación (`--spec none`, lookup n-gram activo):**
 
 | Tarea | decode |
 |---|---:|
-| prosa (ensayo, explicación) | **71,2 / 72,7 tok/s** |
-| código (parser, LRU con docstrings) | **57,3 / 73,1 tok/s** |
+| prosa (ensayo, explicación) | 71,2 / 72,7 tok/s |
+| código (parser, LRU con docstrings) | 57,3 / 73,1 tok/s |
 
-El código largo baja porque el lookup n-gram acepta menos. RS con MTP 2 + suffix reporta
-**84-96 tok/s** en el mismo tipo de tarea, así que **en decode gana RS** y **en prefill gana NInfer**:
-el reparto es prefill 2,5× para NInfer, decode ~1,3× para RS.
+**Con el bloque MTP del artefacto (`--spec mtp --draft-tokens 3`):**
+
+| Tarea | decode | MTP aceptado |
+|---|---:|---:|
+| prosa (ferrocarril) | 84,7 | 198/603 (32,8 %) |
+| prosa (ADN) | 93,0 | 214/555 (38,6 %) |
+| código (parser) | 116,7 | 251/444 (56,5 %) |
+| código (LRU + tests) | **131,0** | 265/399 (66,4 %) |
+
+MTP sube el decode un 20-80 % y **supera a RS** (84-96) en todas las tareas. El n-gram lookup
+queda inactivo con MTP ("copy proposals are not available for it"), así que la tabla solo sirve
+en modo `--spec none`.
+
+**DFlash2 no es aplicable a este artefacto**: el `conversion.json` declara componentes
+`text, ngram, vision, mtp` (sin drafter), y este build limita `--spec dflash2` a Flash-Next e
+Inkling 2 "whose artifact has that drafter". Para Qwen4 el camino especulativo es MTP.
+
+Reparto final: **prefill 2,5× para NInfer** (2.313-2.345 vs 936 a 84k) y **decode también para
+NInfer con MTP** (85-131 vs 84-96 de RS).
 
 ## Temperatura y potencia
 
