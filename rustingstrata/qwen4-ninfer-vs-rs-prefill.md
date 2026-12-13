@@ -71,6 +71,22 @@ NInfer **75-77 °C / 1.230-1.275 MHz / 63-66 W**. Más trabajo con menos vatios.
 - `--reasoning-loop off|stop|conclude` existe en NInfer (cada 512 tokens de pensamiento comprueba
   si repite pasajes). RS no lo tiene; su equivalente es DRY + presence penalty.
 
+## Versiones del motor (A/B, mismos flags `--spec mtp 3`)
+
+| | `2026-12-04.2` | `2026-12-13.5` |
+|---|---:|---:|
+| prefill 5,1k | 1.591 | 1.497 |
+| prefill 20,9k | 2.053 | 2.075 |
+| prefill 84,1k | 2.022 | 2.068 |
+| decode prosa 1 | 84,7 | **94,7** |
+| decode prosa 2 | 93,0 | **111,8** |
+| decode código 1 | 116,7 | **120,3** |
+| decode código 2 | 131,0 | **136,4** |
+
+Prefill empata y decode sube en las cuatro: `2026-12-13.5` (release del 13-dic) es el que
+sirve. Nota: **MTP cuesta ~10 % de prefill** (84k: 2.02-2.07k con MTP frente a 2.31k con
+`--spec none`).
+
 ## Pendiente
 
 - El 4.500 declarado no aparece; techo medido 2.345 con Q4_K_M. Candidatos: artefacto NVFP4
