@@ -25,8 +25,17 @@ Barrido de `--prefill-chunk` (NInfer): 4096 = 1.734/2.350/2.339 · 8192 = 1.713/
 
 ## Decode
 
-NInfer `--spec none` (sin drafter): **88,5 tok/s**. RS con MTP 2 + suffix en producción: ~96 tok/s.
-Es decir, NInfer sin especulación ya casi iguala a RS con ella.
+Medido con el servicio tal cual (tabla n-gram activa, `--spec none`, 400 tokens por petición,
+`temperature 0.7`), leyendo el `decode tok/s` que reporta el propio motor:
+
+| Tarea | decode |
+|---|---:|
+| prosa (ensayo, explicación) | **71,2 / 72,7 tok/s** |
+| código (parser, LRU con docstrings) | **57,3 / 73,1 tok/s** |
+
+El código largo baja porque el lookup n-gram acepta menos. RS con MTP 2 + suffix reporta
+**84-96 tok/s** en el mismo tipo de tarea, así que **en decode gana RS** y **en prefill gana NInfer**:
+el reparto es prefill 2,5× para NInfer, decode ~1,3× para RS.
 
 ## Temperatura y potencia
 
