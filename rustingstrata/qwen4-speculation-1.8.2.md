@@ -55,3 +55,18 @@ Calibración candidata conservada (no aplicada) en
 
 Cambiar de perfil: `~/scripts/rs-serve-profile.sh {current|mtp1|hybrid|suffix} --apply`.
 Repetir el barrido: `~/scripts/rs-qwen4-recalibrate.py --run` (o `--check` sin cortar el servicio).
+
+## Confirmación tras actualizar el binario (2026-12-13, commit `6e4b6381`)
+
+`rs-update.sh update` pasó de `fb3a3d35` a `6e4b6381` (versión sigue diciendo 1.8.2: el número no
+distingue builds de master). Repetida la comparativa con el binario nuevo, los tres perfiles dan lo mismo
+que antes del update (prosa / copia / herramienta):
+
+| modo | antes (`fb3a3d35`) | después (`6e4b6381`) |
+|---|---|---|
+| MTP 2 | 95,8 / 132,2 / 117,7 | 95,8 / 131,9 / 117,0 |
+| MTP 2 + suffix | 91,2 / 153,1 / 108,8 | 95,1 / 159,3 / 111,5 |
+| MTP 1 | 102,0 / 122,9 / 108,5 | 101,8 / 122,5 / 109,2 |
+
+El update (mayoría de commits HIP/Arc/Vulkan/CPU y otros modelos) no mueve el Qwen4 en la V100, y la
+híbrida mantiene su ventaja en copia literal (+21 % sobre MTP 2) con prosa ya empatada.
