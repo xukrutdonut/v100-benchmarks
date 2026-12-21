@@ -15,7 +15,7 @@ V100-PCIE-32GB** (Volta sm_70), setup Khazad-dum.
 - **[mistral5-nano-muse/](mistral5-nano-muse/)** — artefactos NInfer v4 nuevos: **Mistral 5 Nano**
   95B-A7B (expertos en RAM host, 40-47 tok/s decode, 1,35-1,41k prefill) y **Muse Glimmer 1.5 30B**
   NVFP4 (14-15 tok/s; NVFP4 sin tensor cores FP4 en Volta), frente a Qwen4-35B-A3B de referencia
-  (97,6-99,9 tok/s decode, 1,82k prefill).
+  (97,6-99,9 tok/s decode, 1,82k prefill). Incluye [optimizacion-2026-12-21.md](mistral5-nano-muse/optimizacion-2026-12-21.md): barrido de flags de Nano con ninfer-all 2026-12-21.1 (mejor: host + ctx 32768 + MTP 2 = 53,3/45,2 tok/s) y re-bench de Qwen4 con 21.1 (prefill 13k 2,11k tok/s, +16 %).
 
 ## Histórico (motores ya retirados)
 
