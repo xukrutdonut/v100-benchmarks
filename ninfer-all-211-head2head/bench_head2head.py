@@ -50,12 +50,13 @@ def summarize():
                 rows.append((rec["arm"], rec.get("case", "-"), "ERROR: " + rec["error"][:80]))
                 continue
             j = "\n".join(rec.get("journal", []))
+            done = next((l for l in rec.get("journal", []) if " done | " in l), "")
             u = rec["request"].get("usage", {})
-            ttft = _g(r"TTFT ([\d.,]+ ?(?:ms|s))", j)
-            total = _g(r"total ([\d.,]+ ?(?:ms|s))", j)
-            prefill = _g(r"prefill ([\d.,]+k?) tok/s", j)
-            decode = _g(r"decode ([\d.,]+) tok/s", j)
-            mtp = _g(r"mtp accepted ([\d]+/[\d]+ \([\d.]+%\))", j)
+            ttft = _g(r"TTFT ([\d.,]+ ?(?:ms|s))", done)
+            total = _g(r"total ([\d.,]+ ?(?:ms|s))", done)
+            prefill = _g(r"prefill ([\d.,]+k?) tok/s", done)
+            decode = _g(r"decode ([\d.,]+) tok/s", done)
+            mtp = _g(r"mtp accepted ([\d]+/[\d]+ \([\d.]+%\))", done)
             rows.append((rec["arm"], rec["case"],
                          f"TTFT {ttft} | prefill {prefill} tok/s | decode {decode} tok/s"
                          f" | mtp {mtp} | out {u.get('completion_tokens')} tok,"
