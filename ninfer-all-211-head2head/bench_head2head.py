@@ -36,7 +36,9 @@ CASES = [
     ("long8k", None, 64),  # relleno con make_long_prompt(0xC0FFEE, 6500)
 ]
 
-DONE_RE = re.compile(r"req#(\d+) done \|.*?TTFT ([\d.,]+) ?(ms|s).*?total ([\d.,]+) ?(ms|s).*?prefill ([\d.,k]+) tok/s \| decode ([\d.,]+) tok/s(?: \| mtp accepted (\d+)/(\d+) \(([\d.]+)%\))?")
+def _g(pat, text):
+    m = re.search(pat, text)
+    return m.group(1) if m else "?"
 
 
 def summarize():
@@ -48,14 +50,16 @@ def summarize():
                 rows.append((rec["arm"], rec.get("case", "-"), "ERROR: " + rec["error"][:80]))
                 continue
             j = "\n".join(rec.get("journal", []))
-            m = DONE_RE.search(j)
             u = rec["request"].get("usage", {})
+            ttft = _g(r"TTFT ([\d.,]+ ?(?:ms|s))", j)
+            total = _g(r"total ([\d.,]+ ?(?:ms|s))", j)
+            prefill = _g(r"prefill ([\d.,]+k?) tok/s", j)
+            decode = _g(r"decode ([\d.,]+) tok/s", j)
+            mtp = _g(r"mtp accepted ([\d]+/[\d]+ \([\d.]+%\))", j)
             rows.append((rec["arm"], rec["case"],
-                         f"TTFT {m.group(2)+' '+m.group(3) if m else rec['request'].get('ttft_s')}"
-                         f" | prefill {m.group(5) if m else '?'} tok/s"
-                         f" | decode {m.group(6) if m else '?'} tok/s"
-                         f" | mtp {m.group(8)+'/'+m.group(9)+' ('+m.group(10)+'%)' if m and m.group(8) else '-'}"
-                         f" | out {u.get('completion_tokens')} tok, cache {u.get('prompt_tokens_details', {}).get('cached_tokens')}"))
+                         f"TTFT {ttft} | prefill {prefill} tok/s | decode {decode} tok/s"
+                         f" | mtp {mtp} | out {u.get('completion_tokens')} tok,"
+                         f" cache {u.get('prompt_tokens_details', {}).get('cached_tokens')}"))
     lines = ["# Head-to-head ninfer-all 2026-12-21.1 — Mistral 5 Nano vs Qwen4-35B-A3B (V100)",
              "",
              f"Generado {time.strftime('%Y-%m-%d %H:%M:%S %Z')} por bench_head2head.py "
