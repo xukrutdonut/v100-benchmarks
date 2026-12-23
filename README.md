@@ -12,6 +12,9 @@ V100-PCIE-32GB** (Volta sm_70), setup Khazad-dum.
   Qwen4-35B-Q4_K_M (v1.5.1 → v1.5.2), barrido de decodificación especulativa (MTP/DFlash2)
   y **[prefill NInfer vs RustingStrata](rustingstrata/qwen4-ninfer-vs-rs-prefill.md)**
   (resumen: NInfer 2,3-2,35k tok/s a 84k de contexto frente a 936 de RS).
+  Incluye **[Mistral 5 Nano (NemoChonk) en RS 1.8.8](rustingstrata/nemochonk-iq2xxs-rs188.md)**:
+  mejor caso RS con IQ2_XXS + `STRATA_NEMO_FAST=1` = 289/237 tok/s prefill y 38-40 decode, ~5× por
+  debajo de ninfer con el MXFP4; para Mistral 5 Nano gana ninfer.
 - **[mistral5-nano-muse/](mistral5-nano-muse/)** — artefactos NInfer v4 nuevos: **Mistral 5 Nano**
   95B-A7B (expertos en RAM host, 40-47 tok/s decode, 1,35-1,41k prefill) y **Muse Glimmer 1.5 30B**
   NVFP4 (14-15 tok/s; NVFP4 sin tensor cores FP4 en Volta), frente a Qwen4-35B-A3B de referencia

@@ -82,3 +82,13 @@ NO usar         : 1Cat-vLLM, Lapilli, jimmymax (eliminados/retirados)
 > 1.5.2 + GGUF ggml-org** (tabla n-gram integrada): decode 83.9/80.0, prefill 1513/1946.
 > Los packs UD degeneran. Ver [rustingstrata/README.md](rustingstrata/README.md) y
 > [workflow/README.md](workflow/README.md).
+>
+> **Mistral 5 Nano / NemoChonk 95B-A7B (2026-12-21):** gana **ninfer-all 2026-12-21.1 con el
+> artefacto MXFP4 y expertos en RAM host** (`--expert-residency host --spec mtp --draft-tokens 2
+> --no-thinking --max-concurrency 1 --max-context 65536`): 53,3/45,2 tok/s decode y 1,36-1,43k
+> tok/s de prefill largo. RustingStrata 1.8.8 con el GGUF IQ2_XXS (`STRATA_NEMO_FAST=1`) solo
+> alcanza 289/237 prefill y 38-40 decode (~5× menos en prefill) y además ignora MTP y el cuant
+> es menos fiel. Ver [rustingstrata/nemochonk-iq2xxs-rs188.md](rustingstrata/nemochonk-iq2xxs-rs188.md)
+> y [mistral5-nano-muse/optimizacion-2026-12-21.md](mistral5-nano-muse/optimizacion-2026-12-21.md).
+> Motores alternativos descartados para este modelo en V100: **Magnitude** (CUDA solo Ampere+; la
+> V100 no tiene ICD Vulkan) y sus GGUF (MXFP4 58,5 GB no cabe; IQ2_XXS 29,7 GB es peor que el MXFP4).
