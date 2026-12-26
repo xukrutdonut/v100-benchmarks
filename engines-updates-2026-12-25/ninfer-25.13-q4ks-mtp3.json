@@ -1,0 +1,92 @@
+{
+ "engine": "ninfer-q4ks-mtp3",
+ "url": "http://127.0.0.1:8095",
+ "model": "qwen4-q4ks",
+ "tests": [
+  {
+   "test": "prefill_5k",
+   "ok": true,
+   "wall_s": 2.1,
+   "prompt_tokens": 5165,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2460.2,
+   "gpu_before": "71, 50.00 W, 1327 MHz",
+   "gpu_after": "75, 58.36 W, 1342 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_21k",
+   "ok": true,
+   "wall_s": 8.44,
+   "prompt_tokens": 20891,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2476.2,
+   "gpu_before": "74, 52.66 W, 1342 MHz",
+   "gpu_after": "77, 55.63 W, 1290 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_84k",
+   "ok": true,
+   "wall_s": 36.13,
+   "prompt_tokens": 84110,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2328.0,
+   "gpu_before": "77, 51.87 W, 1290 MHz",
+   "gpu_after": "79, 62.09 W, 1380 MHz",
+   "err": null
+  },
+  {
+   "test": "decode_prosa_ferrocarril",
+   "ok": true,
+   "wall_s": 4.1,
+   "prompt_tokens": 51,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 97.5,
+   "finish_reason": "length",
+   "gpu_before": "78, 57.76 W, 1380 MHz",
+   "gpu_after": "80, 71.57 W, 1380 MHz",
+   "text_head": "# La historia del ferrocarril en Espa\u00f1a\n\nLa llegada del ferrocarril a Espa\u00f1a marc\u00f3 un punto de infle",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 546,
+    "draft_n_accepted": 211,
+    "predicted_ms": 3979.099535,
+    "predicted_n": 400,
+    "predicted_per_second": 100.27394300906826,
+    "predicted_per_token_ms": 9.972680538847117,
+    "prompt_ms": 118.798395,
+    "prompt_n": 51,
+    "prompt_per_second": 429.2987291621238,
+    "prompt_per_token_ms": 2.329380294117647
+   }
+  },
+  {
+   "test": "decode_codigo_lru",
+   "ok": true,
+   "wall_s": 2.75,
+   "prompt_tokens": 44,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 145.4,
+   "finish_reason": "length",
+   "gpu_before": "80, 60.91 W, 1380 MHz",
+   "gpu_after": "80, 73.40 W, 1380 MHz",
+   "text_head": "```python\nfrom collections import OrderedDict\nfrom typing import Optional, Any\nimport unittest\n\n\ncla",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 366,
+    "draft_n_accepted": 277,
+    "predicted_ms": 2590.6533980000004,
+    "predicted_n": 400,
+    "predicted_per_second": 154.01519952766756,
+    "predicted_per_token_ms": 6.492865659147871,
+    "prompt_ms": 157.19551,
+    "prompt_n": 44,
+    "prompt_per_second": 279.9062136062283,
+    "prompt_per_token_ms": 3.5726252272727277
+   }
+  }
+ ]
+}

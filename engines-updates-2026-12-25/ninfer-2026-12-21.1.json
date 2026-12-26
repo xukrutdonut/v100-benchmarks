@@ -1,0 +1,92 @@
+{
+ "engine": "ninfer",
+ "url": "http://127.0.0.1:8090",
+ "model": "qwen4-35b-a3b",
+ "tests": [
+  {
+   "test": "prefill_5k",
+   "ok": true,
+   "wall_s": 2.47,
+   "prompt_tokens": 5165,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2088.0,
+   "gpu_before": "75, 47.59 W, 1230 MHz",
+   "gpu_after": "79, 57.62 W, 1357 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_21k",
+   "ok": true,
+   "wall_s": 9.26,
+   "prompt_tokens": 20890,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2256.5,
+   "gpu_before": "78, 55.20 W, 1357 MHz",
+   "gpu_after": "81, 58.53 W, 1357 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_84k",
+   "ok": true,
+   "wall_s": 40.38,
+   "prompt_tokens": 84107,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2083.1,
+   "gpu_before": "80, 57.82 W, 1357 MHz",
+   "gpu_after": "79, 58.22 W, 1380 MHz",
+   "err": null
+  },
+  {
+   "test": "decode_prosa_ferrocarril",
+   "ok": true,
+   "wall_s": 5.03,
+   "prompt_tokens": 51,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 79.6,
+   "finish_reason": "length",
+   "gpu_before": "79, 57.15 W, 1380 MHz",
+   "gpu_after": "79, 64.54 W, 1380 MHz",
+   "text_head": "# La historia del ferrocarril en Espa\u00f1a\n\nEl ferrocarril lleg\u00f3 a Espa\u00f1a en la primera mitad del siglo",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 597,
+    "draft_n_accepted": 194,
+    "predicted_ms": 4795.894218,
+    "predicted_n": 400,
+    "predicted_per_second": 83.19616360645925,
+    "predicted_per_token_ms": 12.019785007518799,
+    "prompt_ms": 225.373569,
+    "prompt_n": 51,
+    "prompt_per_second": 226.29095428665815,
+    "prompt_per_token_ms": 4.419089588235294
+   }
+  },
+  {
+   "test": "decode_codigo_lru",
+   "ok": true,
+   "wall_s": 3.17,
+   "prompt_tokens": 44,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 126.2,
+   "finish_reason": "length",
+   "gpu_before": "79, 58.67 W, 1380 MHz",
+   "gpu_after": "79, 60.18 W, 1380 MHz",
+   "text_head": "```python\n\"\"\"\nImplementaci\u00f3n completa de una cach\u00e9 LRU (Least Recently Used) con tests unitarios.\n\"\"",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 378,
+    "draft_n_accepted": 273,
+    "predicted_ms": 2986.290683,
+    "predicted_n": 400,
+    "predicted_per_second": 133.6105698857046,
+    "predicted_per_token_ms": 7.484437802005013,
+    "prompt_ms": 178.522637,
+    "prompt_n": 44,
+    "prompt_per_second": 246.46734296222613,
+    "prompt_per_token_ms": 4.05733265909091
+   }
+  }
+ ]
+}

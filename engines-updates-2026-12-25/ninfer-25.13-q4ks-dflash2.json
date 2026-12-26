@@ -1,0 +1,92 @@
+{
+ "engine": "ninfer-q4ks-dflash2",
+ "url": "http://127.0.0.1:8095",
+ "model": "qwen4-q4ks",
+ "tests": [
+  {
+   "test": "prefill_5k",
+   "ok": true,
+   "wall_s": 2.68,
+   "prompt_tokens": 5164,
+   "completion_tokens": 1,
+   "prefill_tok_s": 1926.8,
+   "gpu_before": "80, 57.30 W, 1357 MHz",
+   "gpu_after": "82, 60.90 W, 1290 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_21k",
+   "ok": true,
+   "wall_s": 13.0,
+   "prompt_tokens": 20888,
+   "completion_tokens": 1,
+   "prefill_tok_s": 1607.2,
+   "gpu_before": "81, 55.27 W, 1290 MHz",
+   "gpu_after": "81, 57.71 W, 1230 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_84k",
+   "ok": true,
+   "wall_s": 36.34,
+   "prompt_tokens": 84108,
+   "completion_tokens": 1,
+   "prefill_tok_s": 2314.5,
+   "gpu_before": "80, 57.00 W, 1357 MHz",
+   "gpu_after": "79, 56.32 W, 1357 MHz",
+   "err": null
+  },
+  {
+   "test": "decode_prosa_ferrocarril",
+   "ok": true,
+   "wall_s": 4.55,
+   "prompt_tokens": 51,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 87.8,
+   "finish_reason": "length",
+   "gpu_before": "79, 55.81 W, 1357 MHz",
+   "gpu_after": "80, 68.71 W, 1380 MHz",
+   "text_head": "# La historia del ferrocarril en Espa\u00f1a\n\nLa llegada del ferrocarril a Espa\u00f1a marc\u00f3 un punto de infle",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 1260,
+    "draft_n_accepted": 184,
+    "predicted_ms": 4434.749295,
+    "predicted_n": 400,
+    "predicted_per_second": 89.97126409149134,
+    "predicted_per_token_ms": 11.114659887218044,
+    "prompt_ms": 116.456463,
+    "prompt_n": 51,
+    "prompt_per_second": 437.93189906514675,
+    "prompt_per_token_ms": 2.2834600588235294
+   }
+  },
+  {
+   "test": "decode_codigo_lru",
+   "ok": true,
+   "wall_s": 2.72,
+   "prompt_tokens": 44,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 147.2,
+   "finish_reason": "length",
+   "gpu_before": "79, 60.19 W, 1380 MHz",
+   "gpu_after": "79, 70.50 W, 1380 MHz",
+   "text_head": "```python\nfrom __future__ import annotations\n\nfrom collections import OrderedDict\nfrom typing import",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 642,
+    "draft_n_accepted": 292,
+    "predicted_ms": 2551.531257,
+    "predicted_n": 400,
+    "predicted_per_second": 156.37668513970314,
+    "predicted_per_token_ms": 6.394815180451128,
+    "prompt_ms": 160.146069,
+    "prompt_n": 44,
+    "prompt_per_second": 274.7491728941533,
+    "prompt_per_token_ms": 3.6396833863636364
+   }
+  }
+ ]
+}

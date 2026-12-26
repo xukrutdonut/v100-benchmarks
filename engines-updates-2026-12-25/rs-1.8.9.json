@@ -1,0 +1,92 @@
+{
+ "engine": "rs",
+ "url": "http://127.0.0.1:8080",
+ "model": "Qwen4-35B-A3B-Q4_K_M",
+ "tests": [
+  {
+   "test": "prefill_5k",
+   "ok": true,
+   "wall_s": 3.19,
+   "prompt_tokens": 5164,
+   "completion_tokens": 1,
+   "prefill_tok_s": 1620.3,
+   "gpu_before": "75, 48.14 W, 1230 MHz",
+   "gpu_after": "79, 55.85 W, 1357 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_21k",
+   "ok": true,
+   "wall_s": 13.09,
+   "prompt_tokens": 20891,
+   "completion_tokens": 1,
+   "prefill_tok_s": 1595.5,
+   "gpu_before": "78, 55.66 W, 1357 MHz",
+   "gpu_after": "81, 57.11 W, 1357 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_84k",
+   "ok": true,
+   "wall_s": 72.78,
+   "prompt_tokens": 84109,
+   "completion_tokens": 1,
+   "prefill_tok_s": 1155.6,
+   "gpu_before": "80, 57.11 W, 1357 MHz",
+   "gpu_after": "78, 57.41 W, 1372 MHz",
+   "err": null
+  },
+  {
+   "test": "decode_prosa_ferrocarril",
+   "ok": true,
+   "wall_s": 7.75,
+   "prompt_tokens": 51,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 51.6,
+   "finish_reason": "length",
+   "gpu_before": "78, 56.78 W, 1372 MHz",
+   "gpu_after": "77, 58.75 W, 1380 MHz",
+   "text_head": "# La historia del ferrocarril en Espa\u00f1a\n\nLa llegada del ferrocarril a Espa\u00f1a marc\u00f3 un antes y un des",
+   "err": null,
+   "timings": {
+    "cache_n": 13,
+    "draft_n": 453,
+    "draft_n_accepted": 172,
+    "predicted_ms": 5459.830432000001,
+    "predicted_n": 400,
+    "predicted_per_second": 73.26234852562541,
+    "predicted_per_token_ms": 13.649576080000001,
+    "prompt_ms": 2278.559409,
+    "prompt_n": 38,
+    "prompt_per_second": 16.677203960495902,
+    "prompt_per_token_ms": 59.962089710526314
+   }
+  },
+  {
+   "test": "decode_codigo_lru",
+   "ok": true,
+   "wall_s": 4.59,
+   "prompt_tokens": 44,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 87.1,
+   "finish_reason": "length",
+   "gpu_before": "77, 58.31 W, 1380 MHz",
+   "gpu_after": "77, 58.56 W, 1380 MHz",
+   "text_head": "```python\nfrom __future__ import annotations\n\nimport unittest\nfrom typing import Generic, Hashable, ",
+   "err": null,
+   "timings": {
+    "cache_n": 13,
+    "draft_n": 350,
+    "draft_n_accepted": 225,
+    "predicted_ms": 4262.521214,
+    "predicted_n": 400,
+    "predicted_per_second": 93.84117519139225,
+    "predicted_per_token_ms": 10.656303035,
+    "prompt_ms": 324.486449,
+    "prompt_n": 31,
+    "prompt_per_second": 95.53557658736005,
+    "prompt_per_token_ms": 10.467304806451613
+   }
+  }
+ ]
+}

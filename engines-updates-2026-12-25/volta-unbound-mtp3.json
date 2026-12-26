@@ -1,0 +1,92 @@
+{
+ "engine": "volta-mtp3",
+ "url": "http://127.0.0.1:8095",
+ "model": "qwen4-volta",
+ "tests": [
+  {
+   "test": "prefill_5k",
+   "ok": true,
+   "wall_s": 1.11,
+   "prompt_tokens": 5164,
+   "completion_tokens": 1,
+   "prefill_tok_s": 4632.9,
+   "gpu_before": "76, 50.12 W, 1252 MHz",
+   "gpu_after": "79, 66.92 W, 1162 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_21k",
+   "ok": true,
+   "wall_s": 4.73,
+   "prompt_tokens": 20891,
+   "completion_tokens": 1,
+   "prefill_tok_s": 4420.9,
+   "gpu_before": "78, 52.38 W, 1230 MHz",
+   "gpu_after": "81, 73.26 W, 1230 MHz",
+   "err": null
+  },
+  {
+   "test": "prefill_84k",
+   "ok": true,
+   "wall_s": 21.35,
+   "prompt_tokens": 84107,
+   "completion_tokens": 1,
+   "prefill_tok_s": 3940.3,
+   "gpu_before": "81, 54.50 W, 1282 MHz",
+   "gpu_after": "81, 67.56 W, 1162 MHz",
+   "err": null
+  },
+  {
+   "test": "decode_prosa_ferrocarril",
+   "ok": true,
+   "wall_s": 3.34,
+   "prompt_tokens": 51,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 119.9,
+   "finish_reason": "length",
+   "gpu_before": "81, 54.37 W, 1230 MHz",
+   "gpu_after": "79, 56.24 W, 1192 MHz",
+   "text_head": "# La historia del ferrocarril en Espa\u00f1a\n\nEl ferrocarril lleg\u00f3 a Espa\u00f1a en la primera mitad del siglo",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 503,
+    "draft_n_accepted": 189,
+    "predicted_ms": 3269.171146,
+    "predicted_n": 400,
+    "predicted_per_second": 122.04928472105142,
+    "predicted_per_token_ms": 8.193411393483709,
+    "prompt_ms": 64.362015,
+    "prompt_n": 51,
+    "prompt_per_second": 792.3928422688444,
+    "prompt_per_token_ms": 1.2620002941176471
+   }
+  },
+  {
+   "test": "decode_codigo_lru",
+   "ok": true,
+   "wall_s": 2.12,
+   "prompt_tokens": 44,
+   "completion_tokens": 400,
+   "decode_tok_s_effective": 188.8,
+   "finish_reason": "length",
+   "gpu_before": "79, 50.14 W, 1230 MHz",
+   "gpu_after": "79, 55.50 W, 1230 MHz",
+   "text_head": "```python\nfrom collections import OrderedDict\nfrom typing import Optional, Any\n\n\nclass LRUCache:\n   ",
+   "err": null,
+   "timings": {
+    "cache_n": 0,
+    "draft_n": 357,
+    "draft_n_accepted": 279,
+    "predicted_ms": 2052.1513919999998,
+    "predicted_n": 400,
+    "predicted_per_second": 194.43009982374636,
+    "predicted_per_token_ms": 5.143236571428571,
+    "prompt_ms": 65.03284,
+    "prompt_n": 44,
+    "prompt_per_second": 676.5812472590771,
+    "prompt_per_token_ms": 1.4780190909090907
+   }
+  }
+ ]
+}
